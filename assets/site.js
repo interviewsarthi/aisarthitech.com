@@ -76,8 +76,9 @@
     function select(n, user) {
       current = n;
       tabs.forEach(function (t, k) {
-        t.setAttribute('aria-selected', k === n ? 'true' : 'false');
-        t.tabIndex = k === n ? 0 : -1;
+        t.dataset.selected = k === n ? 'true' : 'false';
+        var trigger = t.querySelector('.tab-head');
+        if (trigger) trigger.setAttribute('aria-expanded', k === n ? 'true' : 'false');
         var bar = t.querySelector('.bar');
         if (bar) bar.style.transform = 'scaleX(0)';
       });
@@ -96,15 +97,16 @@
       raf = requestAnimationFrame(tick);
     }
     tabs.forEach(function (t, k) {
-      t.addEventListener('click', function (e) {
-        if (e.target.closest('a')) return;
+      var trigger = t.querySelector('.tab-head');
+      if (!trigger) return;
+      trigger.addEventListener('click', function () {
         select(k, true);
       });
-      t.addEventListener('keydown', function (e) {
+      trigger.addEventListener('keydown', function (e) {
         var n = null;
         if (e.key === 'ArrowDown' || e.key === 'ArrowRight') n = (k + 1) % tabs.length;
         if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') n = (k - 1 + tabs.length) % tabs.length;
-        if (n !== null) { e.preventDefault(); select(n, true); tabs[n].focus(); }
+        if (n !== null) { e.preventDefault(); select(n, true); tabs[n].querySelector('.tab-head').focus(); }
       });
     });
     sw.addEventListener('pointerenter', function () { if (finePointer) paused = true; });

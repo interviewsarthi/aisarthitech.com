@@ -151,20 +151,20 @@ svg.icon{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;s
 .tabs{display:grid;gap:10px}
 .tab{position:relative;display:block;width:100%;text-align:left;padding:18px 20px 18px 22px;border-radius:18px;border:1px solid transparent;transition:background .3s,border-color .3s;overflow:hidden}
 .tab:hover{background:var(--surface)}
-.tab[aria-selected="true"]{background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02));border-color:var(--line-2)}
-.tab-head{display:flex;align-items:center;gap:14px}
+.tab[data-selected="true"]{background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02));border-color:var(--line-2)}
+.tab-head{width:100%;display:flex;align-items:center;gap:14px;padding:0;border:0;color:inherit;text-align:left;background:transparent;font:inherit;cursor:pointer}
 .tab-head .ico{width:42px;height:42px;flex:none;border-radius:13px;display:grid;place-items:center;color:var(--k);background:color-mix(in srgb,var(--k) 12%,transparent)}
 .tab-head .ico svg.icon{width:20px;height:20px}
 .tab-head b{display:block;font-size:17.5px;letter-spacing:-.01em}
 .tab-head small{display:block;font-size:13.5px;color:var(--muted)}
 .tab-body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s var(--ease)}
-.tab[aria-selected="true"] .tab-body{grid-template-rows:1fr}
+.tab[data-selected="true"] .tab-body{grid-template-rows:1fr}
 .tab-body>div{overflow:hidden}
 .tab-body p{padding:14px 0 4px 56px;color:var(--soft);font-size:15px;line-height:1.55}
 .tab-body .go{display:inline-flex;align-items:center;gap:6px;margin:8px 0 2px 56px;font-size:14.5px;font-weight:650;color:var(--k);text-decoration:none}
 .tab-body .go svg.icon{width:16px;height:16px}
 .tab .bar{position:absolute;left:0;bottom:0;height:2px;width:100%;background:var(--k);transform-origin:left;transform:scaleX(0);opacity:0}
-.tab[aria-selected="true"] .bar{opacity:.9}
+.tab[data-selected="true"] .bar{opacity:.9}
 .screen{position:relative}
 .screen::before{content:"";position:absolute;inset:8% 4% -6%;border-radius:40px;background:radial-gradient(closest-side,color-mix(in srgb,var(--k,#7c9cff) 45%,transparent),transparent);filter:blur(40px);opacity:.7;transition:background .6s}
 .screen .frame{aspect-ratio:16/10.6;background:#0d1426}
