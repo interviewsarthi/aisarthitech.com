@@ -2,5 +2,51 @@
   "latest": "1.0.56",
   "app_latest": "1.0.56",
   "note": "",
-  "url": "https://aisarthitech.com/live/#download"
+  "url": "https://aisarthitech.com/live/#download",
+  "products": {
+    "live": {
+      "in": [
+        {
+          "title": "2 hours",
+          "price": "₹399",
+          "detail": "For one or two interviews. Hours never expire.",
+          "url": "https://license.aisarthitech.com/buy?pack=h2"
+        },
+        {
+          "title": "5 hours",
+          "price": "₹899",
+          "detail": "For a few rounds of interviews. Hours never expire.",
+          "url": "https://license.aisarthitech.com/buy?pack=h5",
+          "badge": "Best value"
+        },
+        {
+          "title": "10 hours",
+          "price": "₹1,599",
+          "detail": "For a full job search, the lowest price per hour.",
+          "url": "https://license.aisarthitech.com/buy?pack=h10"
+        }
+      ],
+      "intl": [
+        {
+          "title": "2 hours",
+          "price": "₹399",
+          "detail": "For one or two interviews. Hours never expire.",
+          "url": "https://license.aisarthitech.com/buy?pack=h2"
+        },
+        {
+          "title": "5 hours",
+          "price": "₹899",
+          "detail": "For a few rounds of interviews. Hours never expire.",
+          "url": "https://license.aisarthitech.com/buy?pack=h5",
+          "badge": "Best value"
+        },
+        {
+          "title": "10 hours",
+          "price": "₹1,599",
+          "detail": "For a full job search, the lowest price per hour.",
+          "url": "https://license.aisarthitech.com/buy?pack=h10"
+        }
+      ]
+    }
+  }
 }

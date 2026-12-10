@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI Sarthi Live · AI interview assistant with hours included</title>
-<meta name="description" content="AI Sarthi Live: an AI interview assistant for Windows with interview hours included. Answers from your CV, no AI key needed, pay only from when the interviewer is heard until you press Stop.">
+<meta name="description" content="AI Sarthi Live: an AI interview assistant for Windows with interview hours included. Answers from your CV in English, Hindi or Hinglish, no AI key needed. 2 hours ₹399, 5 hours ₹899, 10 hours ₹1,599.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://aisarthitech.com/live/">
 <meta name="theme-color" content="#060a14">
@@ -18,13 +18,13 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AI Sarthi Tech">
 <meta property="og:title" content="AI Sarthi Live · AI interview assistant with hours included">
-<meta property="og:description" content="AI Sarthi Live: an AI interview assistant for Windows with interview hours included. Answers from your CV, no AI key needed, pay only from when the interviewer is heard until you press Stop.">
+<meta property="og:description" content="AI Sarthi Live: an AI interview assistant for Windows with interview hours included. Answers from your CV in English, Hindi or Hinglish, no AI key needed. 2 hours ₹399, 5 hours ₹899, 10 hours ₹1,599.">
 <meta property="og:url" content="https://aisarthitech.com/live/">
 <meta property="og:image" content="https://aisarthitech.com/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"AI Sarthi Live","operatingSystem":"Windows 10, Windows 11","applicationCategory":"BusinessApplication","description":"AI interview assistant for Windows with interview hours included: it listens to the interviewer and shows a suggested answer from your CV.","publisher":{"@type":"Organization","name":"AI Sarthi Tech","url":"https://aisarthitech.com/"},"url":"https://aisarthitech.com/live/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"AI Sarthi Live","operatingSystem":"Windows 10, Windows 11","applicationCategory":"BusinessApplication","description":"AI interview assistant for Windows with interview hours included: it listens to the interviewer and shows a suggested answer from your CV.","offers":[{"@type":"Offer","name":"2 hours","price":"399","priceCurrency":"INR"},{"@type":"Offer","name":"5 hours","price":"899","priceCurrency":"INR"},{"@type":"Offer","name":"10 hours","price":"1599","priceCurrency":"INR"}],"publisher":{"@type":"Organization","name":"AI Sarthi Tech","url":"https://aisarthitech.com/"},"url":"https://aisarthitech.com/live/"}</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -41,52 +41,160 @@
   </div>
 </header>
 
+<style>
+.lv-hero{position:relative;padding:150px 0 70px;overflow:hidden;isolation:isolate}
+.lv-hero .aurora.a{width:520px;height:520px;left:-160px;top:-200px}.lv-hero .aurora.b{width:480px;height:480px;right:-120px;top:-120px}
+.lv-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.lv-hero h1{font-size:clamp(38px,5vw,64px);letter-spacing:-.045em;margin:20px 0 20px}
+.lv-hero .lead{color:var(--soft);font-size:18px;max-width:620px}
+.lv-hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.lv-small{margin-top:18px;display:grid;gap:6px;font-size:14px;color:var(--muted)}
+.lv-panel{max-width:470px;margin-left:auto}
+.lv-panel .frame img{width:100%;height:auto}
+.btn.soon{opacity:.62;cursor:default;pointer-events:none}
+.lv-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:10px}
+.lv-stats div{padding:20px;border-radius:18px;background:var(--surface);border:1px solid var(--line);text-align:center}
+.lv-stats b{display:block;font-size:30px;letter-spacing:-.03em}
+.lv-stats span{font-size:13.5px;color:var(--muted)}
+.lv-works{margin-top:26px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center;color:var(--soft);font-size:14.5px}
+.lv-works li{padding:8px 14px;border-radius:999px;background:var(--surface);border:1px solid var(--line)}
+.lv-works .why{width:100%;text-align:center;color:var(--muted);font-size:13.5px;margin-top:6px;background:none;border:0;padding:0}
+.lv-band{border-radius:28px;padding:56px 48px;background:linear-gradient(140deg,rgba(124,156,255,.16),rgba(169,139,255,.12) 50%,rgba(79,217,242,.08));border:1px solid var(--line-2);text-align:center}
+.lv-band h2{font-size:clamp(30px,4vw,46px)}
+.lv-band>p{margin:16px auto 0;max-width:640px;color:var(--soft)}
+.lv-band .trio{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px;text-align:left}
+.lv-band .trio div{padding:20px;border-radius:16px;background:rgba(6,10,20,.45);border:1px solid var(--line)}
+.lv-band .trio b{display:block;font-size:17px}.lv-band .trio span{font-size:14.5px;color:var(--muted)}
+.lv-band .fine{margin-top:18px;font-size:12.5px;color:var(--muted)}
+.lv-band .prices{margin-top:22px;font-size:17px;color:var(--soft)}.lv-band .prices b{font-size:26px;color:#fff}
+.lv-prices{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
+.lv-price{padding:30px 28px;display:flex;flex-direction:column}
+.lv-price.best{border-color:color-mix(in srgb,var(--live) 60%,transparent);box-shadow:0 0 60px -20px color-mix(in srgb,var(--live) 70%,transparent)}
+.lv-price .kicker{font-size:12px;font-weight:650;letter-spacing:.14em;text-transform:uppercase;color:var(--live)}
+.lv-price h3{font-size:22px;margin-top:8px}
+.lv-price .amt{margin-top:16px;font-size:44px;font-weight:700;letter-spacing:-.04em;line-height:1}
+.lv-price .amt small{font-size:15px;font-weight:500;color:var(--muted);letter-spacing:0;margin-left:6px}
+.lv-price .per{margin-top:8px;font-size:14px;color:var(--soft)}
+.lv-price p.for{margin-top:10px;color:var(--muted);font-size:15px}
+.lv-price .ticks{flex:1}.lv-price .ticks li svg.icon{color:var(--live)}
+.lv-price .btn{margin-top:24px;width:100%}
+.lv-feat{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.lv-feat .card{padding:28px}
+.lv-feat .ico{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;color:var(--live);background:color-mix(in srgb,var(--live) 12%,transparent);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--live) 28%,transparent)}
+.lv-feat h3{font-size:19px;margin-top:18px}.lv-feat p{margin-top:8px;color:var(--muted);font-size:15px}
+.lv-cta{text-align:center}.lv-cta h2{font-size:clamp(32px,4.4vw,54px)}.lv-cta p{margin-top:16px;color:var(--muted)}
+.lv-cta .actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:28px}
+@media (max-width:900px){.lv-grid{grid-template-columns:1fr;gap:40px}.lv-panel{margin:0 auto}.lv-prices,.lv-feat,.lv-band .trio{grid-template-columns:1fr}.lv-stats{grid-template-columns:repeat(2,1fr)}.lv-band{padding:40px 22px}}
+</style>
 <main id="main">
-<section class="page-hero">
+<section class="lv-hero">
   <div class="hero-bg" aria-hidden="true"><div class="aurora a"></div><div class="aurora b"></div><div class="aurora c"></div><div class="grid-fade"></div></div>
+  <div class="wrap lv-grid">
+    <div>
+      <span class="pill reveal"><span class="dot"></span>AI Sarthi Live · Windows app · Teams, Zoom, Meet</span>
+      <h1 class="reveal" style="--d:.08s">AI interview assistant that answers from your own CV. <span class="grad-text">AI included.</span></h1>
+      <p class="lead reveal" style="--d:.16s">See suggested answers from your experience during Teams, Zoom or Google Meet interviews, in English, Hindi or Hinglish. No AI key to set up: buy interview hours and pay only from the first question until you press Stop. The answer panel is private to you.*</p>
+      <div class="actions reveal" style="--d:.24s"><a class="btn btn-primary" href="#prices">See prices <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a><span class="btn btn-ghost soon" aria-disabled="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8"/><rect x="13" y="3" width="8" height="8"/><rect x="3" y="13" width="8" height="8"/><rect x="13" y="13" width="8" height="8"/></svg>Microsoft Store · coming soon</span></div>
+      <div class="lv-small reveal" style="--d:.3s"><span>Windows 10 (2004+) or Windows 11 · no account · no AI key</span><span>2 free practice interviews on every PC before you buy</span></div>
+    </div>
+    <div class="lv-panel reveal" style="--d:.16s"><div class="frame"><div class="frame-bar"><i></i><i></i><i></i><b>AI Sarthi Live · During an interview</b></div><img src="/assets/screens/aisarthi-live-panel.webp" alt="AI Sarthi Live answer panel with a coding answer and a spoken answer" width="900" height="998" loading="eager" decoding="async"></div></div>
+  </div>
+</section>
+<section class="section" style="padding-top:0;padding-bottom:70px">
   <div class="wrap">
-    <span class="eyebrow reveal">AI Sarthi Live</span>
-    <h1 class="reveal" style="--d:.08s">Interview hours, <span class="grad-text">AI included.</span></h1>
-    <p class="lead reveal" style="--d:.16s">AI Sarthi Live listens to the interviewer's question and shows a suggested answer from your own CV, during the interview. No AI key to set up: buy hours, and pay only for the time the interviewer is talking to you.</p>
-    <div class="actions reveal" style="--d:.24s;margin-top:28px"><a class="btn btn-primary" href="#buy">Buy interview hours <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a><a class="btn btn-ghost" href="#download">Get the app</a></div>
+    <div class="lv-stats reveal"><div><b>Seconds</b><span>for an answer to start appearing</span></div><div><b>3</b><span>languages: English · Hindi · Hinglish</span></div><div><b>2</b><span>free practice interviews</span></div><div><b>0</b><span>subscriptions: nothing auto-renews</span></div></div>
+    <ul class="lv-works reveal"><li>Microsoft Teams</li><li>Zoom</li><li>Google Meet</li><li>Webex</li><li>Skype</li><li>WhatsApp call</li><li class="why">It listens to your computer's own sound, so the meeting app makes no difference. No bot ever joins the call.</li></ul>
   </div>
 </section>
 <section class="section" style="padding-top:0">
   <div class="wrap">
-    <div class="bento" style="grid-template-columns:repeat(auto-fit,minmax(230px,1fr))">
-      <article class="card reveal"><span class="ico"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span><h3>Pay for interview time only</h3><p>The clock starts when the interviewer is first heard and stops when you press Stop. Waiting for them to join is free.</p></article>
-      <article class="card reveal" style="--d:.1s"><span class="ico"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8M8 17h5"/></svg></span><h3>Answers from your CV</h3><p>Suggested answers use your own CV and the job you're interviewing for, with your level and answer length.</p></article>
-      <article class="card reveal" style="--d:.2s"><span class="ico"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 2l-2 2m-7.6 7.6a5.5 5.5 0 1 1-7.8 7.8 5.5 5.5 0 0 1 7.8-7.8zm0 0L15.5 7.5m0 0 3 3L22 7l-3-3m-3.5 3.5L19 4"/></svg></span><h3>No AI key needed</h3><p>The AI is included in your hours. Install, add your CV, paste your key, start.</p></article>
-      <article class="card reveal" style="--d:.3s"><span class="ico"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></span><h3>Hours never expire</h3><p>Pay once. No subscription and no auto-renew. More hours go on the same key.</p></article>
+    <div class="lv-band reveal">
+      <span class="eyebrow">Why AI Sarthi Live</span>
+      <h2 style="margin-top:16px">Answers from your own CV, <span class="grad-text">on a panel that is private to you.*</span></h2>
+      <p>It hears the interviewer's question and shows an answer built from your own CV and the job, in seconds.</p>
+      <div class="trio"><div><b>Your CV</b><span>Answers come from your own CV, projects and the job description.</span></div><div><b>Private to you*</b><span>Left out of supported screen sharing on Windows.</span></div><div><b>Pay per hour</b><span>Interview time only, to the second. Hours never expire.</span></div></div>
+      <p class="prices"><b>₹399</b> for 2 hours · <b>₹899</b> for 5 hours · <b>₹1,599</b> for 10 hours</p>
+      <p class="fine">*Left out of supported screen capture on Windows 10 (2004+) and Windows 11. Test your meeting setup first. Use it for practice and for interviews where an AI assistant is allowed.</p>
     </div>
   </div>
 </section>
-<section class="section" id="buy">
+<section class="section" id="prices" style="padding-top:20px">
   <div class="wrap">
-    <div class="section-head reveal"><span class="eyebrow">Hour packs</span><h2>Buy the hours you need</h2><p class="lead">Three packs: 2, 5 or 10 interview hours. See the prices and pay on our secure checkout. India only for now: UPI, cards and netbanking.</p></div>
-    <div class="bento">
-      <article class="card step-card reveal" style="--k:var(--live)"><span class="kicker">Starter</span><h3>2 hours</h3><p>For one or two interviews this week.</p><span class="meta">Hours never expire</span><a class="go" href="https://license.aisarthitech.com/buy?pack=h2">See price and buy <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></article>
-      <article class="card step-card reveal" style="--k:var(--live);--d:.1s"><span class="kicker">Best value</span><h3>5 hours</h3><p>For a few rounds of interviews.</p><span class="meta">Hours never expire</span><a class="go" href="https://license.aisarthitech.com/buy?pack=h5">See price and buy <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></article>
-      <article class="card step-card reveal" style="--k:var(--live);--d:.2s"><span class="kicker">Lowest per hour</span><h3>10 hours</h3><p>For a full job search.</p><span class="meta">Hours never expire</span><a class="go" href="https://license.aisarthitech.com/buy?pack=h10">See price and buy <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></article>
-    </div>
-    <p class="fine reveal" style="margin-top:22px">Your key arrives on screen and by email within seconds. Bought before with the same email? The new hours are added to your key. Refunds are for technical problems only: <a href="/refunds/">refund policy</a>.</p>
+    <div class="section-head reveal"><span class="eyebrow">Pricing</span><h2>Pay for interview time. Nothing else.</h2><p>Buy a pack of hours once and use them across as many interviews as you like. Nothing renews and nothing is charged again. Bigger packs cost less per hour.</p></div>
+    <div class="lv-prices"><article class="card lv-price reveal" style="--d:0s"><span class="kicker">Starter</span><h3>2 hours</h3><div class="amt">₹399<small>one-time</small></div><div class="per">₹200 per interview hour</div><p class="for">For one or two interviews this week.</p><ul class="ticks"><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>2 hours of live interview help</span></li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Hours never expire</span></li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>On up to 2 Windows PCs</span></li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Counted to the second from the first question</span></li></ul><span class="btn btn-ghost soon" aria-disabled="true">Coming soon</span></article><article class="card lv-price best reveal" style="--d:0.1s"><span class="kicker">Best value</span><h3>5 hours</h3><div class="amt">₹899<small>one-time</small></div><div class="per">₹180 per interview hour</div><p class="for">For a few rounds of interviews.</p><ul class="ticks"><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>5 hours of live interview help</span></li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Hours never expire</span></li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>On up to 2 Windows PCs</span></li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Counted to the second from the first question</span></li></ul><span class="btn btn-ghost soon" aria-disabled="true">Coming soon</span></article><article class="card lv-price reveal" style="--d:0.2s"><span class="kicker">Lowest per hour</span><h3>10 hours</h3><div class="amt">₹1,599<small>one-time</small></div><div class="per">₹160 per interview hour</div><p class="for">For a full job search.</p><ul class="ticks"><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>10 hours of live interview help</span></li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Hours never expire</span></li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>On up to 2 Windows PCs</span></li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Counted to the second from the first question</span></li></ul><span class="btn btn-ghost soon" aria-disabled="true">Coming soon</span></article></div>
+    <div class="price-note reveal" style="margin-top:26px"><p><strong>Hour packs open soon.</strong> India only at launch: UPI, cards and netbanking on a secure payment page. Your key arrives on screen and by email within seconds; buy again with the same email and the new hours are added to your key. Refunds are for technical problems: <a href="/refunds/">refund policy</a>.</p></div>
   </div>
 </section>
-<section class="section" id="download">
+<section class="section" style="padding-top:0">
   <div class="wrap">
-    <div class="section-head reveal"><span class="eyebrow">Get started</span><h2>Three steps</h2></div>
+  <article class="product" style="--k:var(--live)">
+    <div class="reveal">
+      <span class="tag"><span class="ico"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span>Private to you</span>
+      <h2>Your panel is private to you.</h2>
+      <p class="desc">AI Sarthi Live's panel is left out of supported screen sharing on Windows 10 (2004+) and Windows 11. The result depends on how the screen is shared and your setup, so test it with a practice call before the interview.</p>
+      <ul class="ticks"><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><b>No bot joins your call.</b> It listens to your computer's own audio: no extra participant, nothing in the guest list.</span></li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><b>Left out of supported screen share:</b> in a full-screen or window share from Windows 10 (2004+) or 11, in Teams, Zoom, Google Meet and other call apps.</span></li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><b>Silent.</b> It reads, never speaks. No audio goes into the call.</span></li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><b>Out of your way.</b> Drag the panel anywhere, change the text size, dim it, keep it at the edge of your eye.</span></li></ul>
+    </div>
+    <div class="product-media reveal" style="--d:.12s"><div class="frame light"><div class="frame-bar"><i></i><i></i><i></i><b>AI Sarthi Live · Light panel</b></div><img src="/assets/screens/aisarthi-live-panel-light.webp" alt="AI Sarthi Live answer panel in the light theme" width="900" height="998" loading="lazy" decoding="async"></div></div>
+  </article>
+  </div>
+</section>
+<section class="section" style="padding-top:20px">
+  <div class="wrap">
+    <div class="section-head reveal"><span class="eyebrow">What you get</span><h2>Not generic answers. Yours.</h2><p>Made in India for Indian interviews, from campus rounds to senior technical panels, and it works anywhere.</p></div>
+    <div class="lv-feat">
+      <article class="card reveal"><span class="ico"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0"/><path d="M12 17v5"/></svg></span><h3>Live transcript</h3><p>Who said what, as it happens. A three-part question never gets lost, and you can type a question you missed.</p></article>
+      <article class="card reveal" style="--d:.08s"><span class="ico"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></svg></span><h3>Answers in seconds</h3><p>A spoken-style answer appears the moment the question ends: first person, with the key phrases in bold.</p></article>
+      <article class="card reveal" style="--d:.16s"><span class="ico"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/><path d="m9 8-2 2 2 2M15 8l2 2-2 2"/></svg></span><h3>Reads the shared screen</h3><p>A coding question or an MCQ on their screen? One click reads it and gives the code in your language plus a short explanation.</p></article>
+      <article class="card reveal"><span class="ico"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 8"/><path d="m13 21 4-9 4 9M14.5 18h5"/></svg></span><h3>Hindi · English · Hinglish</h3><p>Understands the mix that Indian interviews are actually in, and answers in the same language.</p></article>
+      <article class="card reveal" style="--d:.08s"><span class="ico"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8M8 17h5"/></svg></span><h3>Your CV and your own stories</h3><p>Answers use your CV, the job description and examples from your own work, at your level and in the length you pick.</p></article>
+      <article class="card reveal" style="--d:.16s"><span class="ico"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg></span><h3>Report after the interview</h3><p>When you press Stop, see every question you were asked with feedback on how to answer it better next time.</p></article>
+    </div>
+  </div>
+</section>
+<section class="section" style="padding-top:0">
+  <div class="wrap">
+  <article class="product" style="--k:var(--live)">
+    <div class="reveal">
+      <span class="tag"><span class="ico"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8M8 17h5"/></svg></span>Answer style</span>
+      <h2>Answers that sound like you.</h2>
+      <p class="desc">Pick how long the answers are, how they sound and your experience level. Each change is saved at once and the next answer follows it.</p>
+      <ul class="ticks"><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Detailed, normal or short answers, or automatic for each question</span></li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Simple everyday English or polished professional</span></li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Your experience level, so a fresher never sounds like a director</span></li></ul>
+    </div>
+    <div class="product-media reveal" style="--d:.12s"><div class="frame light"><div class="frame-bar"><i></i><i></i><i></i><b>AI Sarthi Live · Answer style</b></div><img src="/assets/screens/aisarthi-live-answers.webp" alt="AI Sarthi Live answer style settings" width="1600" height="1000" loading="lazy" decoding="async"></div></div>
+  </article>
+  <article class="product" style="--k:var(--live)">
+    <div class="reveal">
+      <span class="tag"><span class="ico"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span>Your hours</span>
+      <h2>Your hours, always in view.</h2>
+      <p class="desc">The Home screen shows exactly how much interview time is left on your key. The app tells you at 5 minutes and at 1 minute, and at zero it finishes the answer on screen before it stops.</p>
+      <ul class="ticks"><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Clock runs from the first question until you press Stop</span></li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Waiting for the interviewer is free for up to 10 minutes</span></li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>If nobody speaks for 10 minutes it asks if you're still there</span></li></ul>
+    </div>
+    <div class="product-media reveal" style="--d:.12s"><div class="frame light"><div class="frame-bar"><i></i><i></i><i></i><b>AI Sarthi Live · Home</b></div><img src="/assets/screens/aisarthi-live-home.webp" alt="AI Sarthi Live Home screen showing interview hours left" width="1600" height="1000" loading="lazy" decoding="async"></div></div>
+  </article>
+  </div>
+</section>
+<section class="section" id="download" style="padding-top:20px">
+  <div class="wrap">
+    <div class="section-head reveal"><span class="eyebrow">Get started</span><h2>Set up in about 5 minutes. Then practise.</h2></div>
     <div class="bento">
-      <article class="card step-card reveal" style="--k:var(--live)"><span class="num">1</span><span class="kicker">Get the app</span><h3>Microsoft Store</h3><p>Install AI Sarthi Live on your Windows 10 or 11 PC.</p><a class="go" href="https://apps.microsoft.com/detail/9PN0BDM93PRT">Open the Microsoft Store <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></article>
-      <article class="card step-card reveal" style="--k:var(--live);--d:.1s"><span class="num">2</span><span class="kicker">Set it up</span><h3>Add your CV and practise</h3><p>Add your CV and the job. Two free practice interviews show you how the answers look.</p></article>
-      <article class="card step-card reveal" style="--k:var(--live);--d:.2s"><span class="num">3</span><span class="kicker">Interview</span><h3>Paste your key</h3><p>Buy hours, paste the key from your email, and press Start when your interview begins.</p></article>
+      <article class="card step-card reveal" style="--k:var(--live)"><span class="num">1</span><span class="kicker">Get the app</span><h3>Microsoft Store</h3><p>Install AI Sarthi Live on your Windows 10 or 11 PC. No account and no sign-in.</p><span class="meta">Coming soon to the Microsoft Store</span></article>
+      <article class="card step-card reveal" style="--k:var(--live);--d:.1s"><span class="num">2</span><span class="kicker">Set it up</span><h3>Add your CV and practise</h3><p>Add your CV and the job. Two free practice interviews show you how the answers look, before you spend any hours.</p></article>
+      <article class="card step-card reveal" style="--k:var(--live);--d:.2s"><span class="num">3</span><span class="kicker">Interview</span><h3>Paste your key, press Start</h3><p>Buy hours, paste the key from your email, open your meeting and press Start Live when the interview begins.</p></article>
     </div>
     <p class="fine reveal" style="margin-top:22px">Use AI assistance only where your interviewer, employer or assessment allows it. AI Sarthi Live helps you answer; it can't promise a job or an offer.</p>
   </div>
 </section>
-<section class="section">
+<section class="section" style="padding-top:0">
   <div class="wrap">
-    <div class="section-head reveal"><span class="eyebrow">Questions</span><h2>How the hours work</h2></div>
-    <div class="faq reveal"><details open><summary>When does the clock start and stop?<span class="plus" aria-hidden="true"></span></summary><div class="answer">It starts the first time the app hears a question: from the interviewer, or from you if you test it with your own voice before the call. It stops the moment you press Stop. Hours are counted to the second, not rounded up to the minute.</div></details><details><summary>Do I pay while I wait for the interviewer?<span class="plus" aria-hidden="true"></span></summary><div class="answer">No. Waiting for the interviewer to join is free for up to 10 minutes each interview (30 minutes a day). After that the waiting time counts.</div></details><details><summary>What happens when my hours run low?<span class="plus" aria-hidden="true"></span></summary><div class="answer">The app tells you when 5 minutes are left and again at 1 minute. At zero it finishes the answer already on screen, then stops. Buy another pack and the new hours are added to the same key.</div></details><details><summary>What if I forget to press Stop?<span class="plus" aria-hidden="true"></span></summary><div class="answer">If nobody speaks for 10 minutes, the app asks “Are you still there?”. Tap “I'm here” or say something to carry on; with no reply in 60 seconds it ends the interview so your hours aren't used up.</div></details><details><summary>Do my hours expire?<span class="plus" aria-hidden="true"></span></summary><div class="answer">No. Hours stay on your key until you use them, with no monthly fee and no auto-renew.</div></details><details><summary>Do I need my own AI key?<span class="plus" aria-hidden="true"></span></summary><div class="answer">No. The AI is included in your hours. Install the app, add your CV, paste your key and start.</div></details><details><summary>Can I try it before I buy?<span class="plus" aria-hidden="true"></span></summary><div class="answer">Yes. The app includes 2 free practice interviews of about 3 minutes on each PC. It asks practice questions and shows answers from your own CV.</div></details><details><summary>How many PCs can I use?<span class="plus" aria-hidden="true"></span></summary><div class="answer">One key works on up to 2 Windows PCs, for example a laptop and a home PC. Both use the same hours.</div></details><details><summary>How do I pay?<span class="plus" aria-hidden="true"></span></summary><div class="answer">UPI, cards or netbanking, through a secure payment page. Hour packs are sold in India for now.</div></details><details><summary>What if it doesn't work?<span class="plus" aria-hidden="true"></span></summary><div class="answer">Write to <a href="mailto:contact@aisarthitech.com">contact@aisarthitech.com</a> and we'll help. If a technical problem on our side stops the app from working for you and we can't fix it, you get your money back: see the <a href="/refunds/">refund policy</a>.</div></details></div>
+    <div class="section-head reveal"><span class="eyebrow">Questions</span><h2>Questions people ask before buying</h2></div>
+    <div class="faq reveal"><details open><summary>Can the interviewer see AI Sarthi Live?<span class="plus" aria-hidden="true"></span></summary><div class="answer">The answer panel is left out of supported screen sharing on Windows 10 (version 2004 or later) and Windows 11, in a full-screen or window share in Teams, Zoom, Google Meet and other call apps. It doesn't join your call and never speaks. Results depend on how the screen is shared, so test your own setup with a practice call before the interview.</div></details><details><summary>Which meeting apps does it work with?<span class="plus" aria-hidden="true"></span></summary><div class="answer">Any app that plays the interviewer through your PC: Microsoft Teams, Zoom, Google Meet, Webex, Skype, WhatsApp calls and others. It listens to your computer's own sound, so nothing is installed into the meeting app.</div></details><details><summary>When does the clock start and stop?<span class="plus" aria-hidden="true"></span></summary><div class="answer">It starts the first time the app hears a question: from the interviewer, or from you if you test it with your own voice before the call. It stops the moment you press Stop. Hours are counted to the second, not rounded up to the minute.</div></details><details><summary>Do I pay while I wait for the interviewer?<span class="plus" aria-hidden="true"></span></summary><div class="answer">No. Waiting for the interviewer to join is free for up to 10 minutes each interview (30 minutes a day). After that the waiting time counts.</div></details><details><summary>What happens when my hours run low?<span class="plus" aria-hidden="true"></span></summary><div class="answer">The app tells you when 5 minutes are left and again at 1 minute. At zero it finishes the answer already on screen, then stops. Buy another pack and the new hours are added to the same key.</div></details><details><summary>What if I forget to press Stop?<span class="plus" aria-hidden="true"></span></summary><div class="answer">If nobody speaks for 10 minutes, the app asks “Are you still there?”. Tap “I'm here” or say something to carry on; with no reply in 60 seconds it ends the interview so your hours aren't used up.</div></details><details><summary>Do my hours expire?<span class="plus" aria-hidden="true"></span></summary><div class="answer">No. Hours stay on your key until you use them, with no monthly fee and no auto-renew.</div></details><details><summary>Do I need my own AI key?<span class="plus" aria-hidden="true"></span></summary><div class="answer">No. The AI is included in your hours. Install the app, add your CV, paste your key and start.</div></details><details><summary>Can I try it before I buy?<span class="plus" aria-hidden="true"></span></summary><div class="answer">Yes. The app includes 2 free practice interviews of about 3 minutes on each PC. A practice interviewer asks questions out loud and you see the answers appear from your own CV.</div></details><details><summary>How many PCs can I use?<span class="plus" aria-hidden="true"></span></summary><div class="answer">One key works on up to 2 Windows PCs, for example a laptop and a home PC. Both use the same hours.</div></details><details><summary>How do I pay?<span class="plus" aria-hidden="true"></span></summary><div class="answer">UPI, cards or netbanking, through a secure payment page. Hour packs are sold in India for now.</div></details><details><summary>What if it doesn't work?<span class="plus" aria-hidden="true"></span></summary><div class="answer">Write to <a href="mailto:contact@aisarthitech.com">contact@aisarthitech.com</a> and we'll help. If a technical problem on our side stops the app from working for you and we can't fix it, you get your money back: see the <a href="/refunds/">refund policy</a>.</div></details></div>
+  </div>
+</section>
+<section class="section lv-cta" style="padding-top:0">
+  <div class="wrap reveal">
+    <h2>You knew the answer. <span class="grad-text">You just needed a second.</span></h2>
+    <p>AI Sarthi Live is coming soon to the Microsoft Store.</p>
+    <div class="actions"><a class="btn btn-primary" href="#prices">See prices <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a><span class="btn btn-ghost soon" aria-disabled="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8"/><rect x="13" y="3" width="8" height="8"/><rect x="3" y="13" width="8" height="8"/><rect x="13" y="13" width="8" height="8"/></svg>Microsoft Store · coming soon</span></div>
   </div>
 </section>
 </main>
