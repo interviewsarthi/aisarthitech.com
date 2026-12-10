@@ -4,6 +4,7 @@
 
 ## The apps
 
+- [AI Sarthi Live](https://aisarthitech.com/live/): AI Sarthi Tech's Windows AI interview assistant with interview hours included. It listens to the interviewer's question and shows a suggested answer from your CV. No AI key needed; hour packs (2, 5 or 10 hours, India) never expire, and the clock runs only from when the interviewer is first heard until you press Stop. 2 free practice interviews per PC. Help: contact@aisarthitech.com.
 - [Apply Sarthi](https://interviewsarthi.com/apply/): a Windows app that finds jobs that fit your CV on different job portals, fills in each application and sends it, every day. Free applications every week.
 - [Prep Sarthi](https://interviewsarthi.com/prep/): an AI voice mock interviewer in the browser (phone or computer) that asks about your own CV and the job you want, follows up on weak answers, scores every answer and shows a stronger one. Free demo interview, no sign-up.
 - [Live Sarthi](https://interviewsarthi.com/live/): an AI interview assistant that listens to the interviewer's question and shows a suggested answer based on your CV during the interview. On a Windows 10/11 PC or on your phone. Free minutes to start.

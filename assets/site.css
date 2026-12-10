@@ -365,3 +365,5 @@ svg.icon{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;s
   .rotator span:first-child{transform:none;opacity:1}
   .mission blockquote .w{color:var(--text)}
 }
+/* Phones: four header links don't fit; Products and About stay in the footer (10 Dec 2026, AI Sarthi Live link added). */
+@media (max-width:640px){.nav ul li:nth-child(2),.nav ul li:nth-child(3){display:none}.nav ul a{white-space:nowrap}}
