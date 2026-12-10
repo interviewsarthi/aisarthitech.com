@@ -367,3 +367,93 @@ svg.icon{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;s
 }
 /* Phones: four header links don't fit; Products and About stay in the footer (10 Dec 2026, AI Sarthi Live link added). */
 @media (max-width:640px){.nav ul li:nth-child(2),.nav ul li:nth-child(3){display:none}.nav ul a{white-space:nowrap}}
+
+/* ======================================================================================================================
+   Clean light look (owner, 10 Dec 2026: "the background is overdone"; MCQ: clean light like interviewsarthi.com, whole
+   site). Interview Sarthi's palette with the logo's indigo as the one accent. No glowing blobs, grid, network canvas,
+   glows, 3D tilts or giant footer text. Everything above stays for the layout; this block only restyles it.
+   ====================================================================================================================== */
+:root{
+  --bg:#ffffff;--bg-2:#f7fafc;--surface:#f7fafc;--surface-2:#eef3f8;
+  --line:#dbe4ec;--line-2:#c8d4df;
+  --text:#142b43;--soft:#33495f;--muted:#5b6b7f;
+  --accent:#3b3fc4;--accent-dark:#2f32a3;--tint:#eef0ff;
+  --a1:#3b3fc4;--a2:#3b3fc4;--a3:#3b3fc4;
+  --grad:linear-gradient(90deg,#3b3fc4,#3b3fc4);
+  --apply:#059669;--prep:#2563eb;--live:#6d3fd8;--meeting:#0d9488;
+}
+html,body{background:#fff;color:var(--text)}
+::selection{background:rgba(59,63,196,.18)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline-color:var(--accent)}
+
+/* the decoration goes */
+.hero-bg,.aurora,.grid-fade,.giant,.scroll-cue,.card::after,.screen::before,.product-media::before,.mission::before,
+.cta::before,.frame::before{display:none!important}
+.grad-text,.rotator span,.mission blockquote .w.hl.lit,.contact-card .addr span{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:var(--accent)}
+
+/* header */
+.site-header{background:#fff;border-bottom:1px solid var(--line)}
+.site-header.scrolled{background:rgba(255,255,255,.96);backdrop-filter:none;-webkit-backdrop-filter:none;border-color:var(--line)}
+.logo img{box-shadow:none}
+.nav ul a{color:var(--soft)}
+.nav ul a:hover{color:var(--text);background:var(--surface-2)}
+.nav ul a[aria-current="page"]{color:var(--accent);background:var(--tint);box-shadow:none}
+
+/* buttons */
+.btn-primary{color:#fff;background:var(--accent);box-shadow:none}
+.btn-primary:hover{background:var(--accent-dark);transform:none;box-shadow:none}
+.btn-ghost{color:var(--text);background:#fff;border:1px solid var(--line-2);backdrop-filter:none}
+.btn-ghost:hover{background:var(--surface);border-color:var(--muted);transform:none}
+
+/* type bits */
+.eyebrow{color:var(--accent)}
+.eyebrow::before{background:var(--accent)}
+.pill{background:#fff;border-color:var(--line);color:var(--soft);backdrop-filter:none}
+.pill .dot{box-shadow:none}
+.pill .dot::after{display:none}
+
+/* surfaces */
+.card{background:#fff;border-color:var(--line);box-shadow:0 1px 2px rgba(20,43,67,.04)}
+.card:hover{border-color:var(--line-2);transform:none;box-shadow:0 8px 24px -16px rgba(20,43,67,.25)}
+.step-card .num{color:#fff;box-shadow:0 0 0 6px #fff}
+.bento .ico,.contact-card .ico{color:var(--accent);background:var(--tint);box-shadow:none}
+.glass{background:#fff;border-color:var(--line);backdrop-filter:none}
+.facts-row div,.price-note{background:var(--surface);border-color:var(--line)}
+.trust{background:var(--surface);-webkit-mask-image:none;mask-image:none}
+.marquee{animation:none;width:auto;justify-content:center}
+.marquee ul{flex-wrap:wrap;justify-content:center}
+.marquee ul[aria-hidden="true"]{display:none}
+.marquee ul{gap:10px 28px;padding:20px 24px;max-width:1180px;margin:0 auto}
+.marquee li{color:var(--soft);border:0;padding:0;font-size:14.5px}
+.marquee li svg.icon,.values b svg.icon{color:var(--accent)}
+.tab:hover{background:var(--surface)}
+.tab[data-selected="true"]{background:#fff;border-color:var(--line);box-shadow:0 8px 24px -18px rgba(20,43,67,.3)}
+
+/* app pictures: flat, a soft shadow, no tilt */
+.frame{background:#fff;border:1px solid var(--line);box-shadow:0 24px 48px -28px rgba(20,43,67,.35)}
+.frame-bar{background:#f3f6fa;border-bottom-color:var(--line);color:var(--muted)}
+.stage-inner,.product-media .frame,.product:nth-child(even) .product-media .frame,.product-media:hover .frame{transform:none}
+.float{background:#fff;border-color:var(--line);backdrop-filter:none;-webkit-backdrop-filter:none;box-shadow:0 12px 30px -16px rgba(20,43,67,.35);animation:none}
+.screen .frame,.screen .pane.dark{background:#fff}
+
+/* mission quote, faq, cta */
+.mission blockquote .w{color:rgba(20,43,67,.2)}
+.faq details{background:#fff;border-color:var(--line)}
+.faq details[open]{background:var(--surface);border-color:var(--line-2)}
+.faq summary .plus{border-color:var(--line-2)}
+.faq details[open] summary .plus{background:var(--surface-2)}
+.cta{background:var(--tint);border-color:var(--line)}
+.cta .help a{color:var(--accent)}
+
+/* links in text */
+.faq .answer a,.facts dd a,.contact-card p a,.legal a,.price-note a,.fine a{color:var(--accent)}
+.contact-card .addr{color:var(--text)}
+.socials a{background:#fff;border-color:var(--line)}
+.socials a:hover{background:var(--surface);border-color:var(--line-2)}
+.legal ul li::before{background:var(--accent)}
+.prose .deva{color:var(--text)}
+
+/* footer */
+.site-footer{background:var(--surface);border-top-color:var(--line);color:var(--muted)}
+.site-footer h2{color:var(--text)}
+.site-footer a:hover{color:var(--accent)}
