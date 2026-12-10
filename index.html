@@ -13,7 +13,7 @@
 <link rel="icon" href="/favicon.ico" sizes="32x32 48x48">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=20261210d">
+<link rel="stylesheet" href="/assets/site.css?v=20261210e">
 <script src="/assets/site.js?v=20261127b" defer></script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AI Sarthi Tech">
@@ -43,7 +43,51 @@
   </div>
 </header>
 
-<main id="main">
+<style>
+.lv-hero{position:relative;padding:140px 0 70px;overflow:hidden;isolation:isolate}
+.lv-hero .aurora.a{width:520px;height:520px;left:-160px;top:-200px}.lv-hero .aurora.b{width:480px;height:480px;right:-120px;top:-120px}
+.lv-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.lv-hero h1{font-size:clamp(38px,5vw,64px);letter-spacing:-.045em;margin:20px 0 20px}
+.lv-hero .lead{color:var(--soft);font-size:18px;max-width:620px}
+.lv-hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.lv-small{margin-top:18px;display:grid;gap:6px;font-size:14px;color:var(--muted)}
+.lv-panel{max-width:470px;margin-left:auto}
+.lv-panel .frame img{width:100%;height:auto}
+.btn.soon{opacity:.62;cursor:default;pointer-events:none}
+.lv-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:10px}
+.lv-stats div{padding:20px;border-radius:18px;background:var(--surface);border:1px solid var(--line);text-align:center}
+.lv-stats b{display:block;font-size:30px;letter-spacing:-.03em}
+.lv-stats span{font-size:13.5px;color:var(--muted)}
+.lv-works{margin-top:26px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center;color:var(--soft);font-size:14.5px}
+.lv-works li{padding:8px 14px;border-radius:999px;background:var(--surface);border:1px solid var(--line)}
+.lv-works .why{width:100%;text-align:center;color:var(--muted);font-size:13.5px;margin-top:6px;background:none;border:0;padding:0}
+.lv-band{border-radius:28px;padding:56px 48px;background:var(--tint);border:1px solid var(--line);text-align:center}
+.lv-band h2{font-size:clamp(30px,4vw,46px)}
+.lv-band>p{margin:16px auto 0;max-width:640px;color:var(--soft)}
+.lv-band .trio{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px;text-align:left}
+.lv-band .trio div{padding:20px;border-radius:16px;background:#fff;border:1px solid var(--line)}
+.lv-band .trio b{display:block;font-size:17px}.lv-band .trio span{font-size:14.5px;color:var(--muted)}
+.lv-band .fine{margin-top:18px;font-size:12.5px;color:var(--muted)}
+.lv-band .prices{margin-top:22px;font-size:17px;color:var(--soft)}.lv-band .prices b{font-size:26px;color:var(--text)}
+.lv-prices{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
+.lv-price{padding:30px 28px;display:flex;flex-direction:column}
+.lv-price.best{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.lv-price .kicker{font-size:12px;font-weight:650;letter-spacing:.14em;text-transform:uppercase;color:var(--live)}
+.lv-price h3{font-size:22px;margin-top:8px}
+.lv-price .amt{margin-top:16px;font-size:44px;font-weight:700;letter-spacing:-.04em;line-height:1}
+.lv-price .amt small{font-size:15px;font-weight:500;color:var(--muted);letter-spacing:0;margin-left:6px}
+.lv-price .per{margin-top:8px;font-size:14px;color:var(--soft)}
+.lv-price p.for{margin-top:10px;color:var(--muted);font-size:15px}
+.lv-price .ticks{flex:1}.lv-price .ticks li svg.icon{color:var(--live)}
+.lv-price .btn{margin-top:24px;width:100%}
+.lv-feat{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.lv-feat .card{padding:28px}
+.lv-feat .ico{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;color:var(--live);background:color-mix(in srgb,var(--live) 12%,transparent);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--live) 28%,transparent)}
+.lv-feat h3{font-size:19px;margin-top:18px}.lv-feat p{margin-top:8px;color:var(--muted);font-size:15px}
+.lv-cta{text-align:center}.lv-cta h2{font-size:clamp(32px,4.4vw,54px)}.lv-cta p{margin-top:16px;color:var(--muted)}
+.lv-cta .actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:28px}
+@media (max-width:900px){.lv-grid{grid-template-columns:1fr;gap:40px}.lv-panel{margin:0 auto}.lv-prices,.lv-feat,.lv-band .trio{grid-template-columns:1fr}.lv-stats{grid-template-columns:repeat(2,1fr)}.lv-band{padding:40px 22px}}
+</style><main id="main">
 <section class="lv-hero">
   <div class="hero-bg" aria-hidden="true"><div class="aurora a"></div><div class="aurora b"></div><div class="aurora c"></div><div class="grid-fade"></div></div>
   <div class="wrap lv-grid">
