@@ -1,25 +1,21 @@
-# AI Sarthi Tech
+# AI Sarthi Interview Assistant
 
-> AI Sarthi Tech is a software business in Gurugram, India. It makes the Interview Sarthi apps: four AI tools, one for each step from job search to client meetings. It also makes Campaign Sarthi, an AI social media manager for small businesses. Every app is free to start; paid passes run for a fixed time and never renew by themselves. Plans, prices, help and downloads are on interviewsarthi.com.
+> AI Sarthi Interview Assistant is a Windows AI interview assistant from AI Sarthi Tech (Gurugram, India), with interview hours included. During a Teams, Zoom, Google Meet or other call it listens to the interviewer's question and shows a suggested answer from your own CV and the job description, in English, Hindi or Hinglish. No AI key or account is needed.
 
-## The apps
+## Prices
 
-- [AI Sarthi Live](https://aisarthitech.com/live/): AI Sarthi Tech's Windows AI interview assistant with interview hours included. It listens to the interviewer's question and shows a suggested answer from your CV. No AI key needed. Hour packs, paid once (India): 2 hours ₹399, 5 hours ₹899, 10 hours ₹1,599; the key and its hours last 10 years from first use. Packs open soon. The clock runs only from when the interviewer is first heard until you press Stop. 2 free practice interviews per PC. Help: contact@aisarthitech.com.
-- [Apply Sarthi](https://interviewsarthi.com/apply/): a Windows app that finds jobs that fit your CV on different job portals, fills in each application and sends it, every day. Free applications every week.
-- [Prep Sarthi](https://interviewsarthi.com/prep/): an AI voice mock interviewer in the browser (phone or computer) that asks about your own CV and the job you want, follows up on weak answers, scores every answer and shows a stronger one. Free demo interview, no sign-up.
-- [Live Sarthi](https://interviewsarthi.com/live/): an AI interview assistant that listens to the interviewer's question and shows a suggested answer based on your CV during the interview. On a Windows 10/11 PC or on your phone. Free minutes to start.
-- [Meeting Sarthi](https://interviewsarthi.com/meeting/): a Windows app for client and work calls: live captions and a recap after every call for free, plus short replies from your own project notes.
-- [Campaign Sarthi](https://campaignsarthi.com/): for small businesses in India. An AI social media manager in the browser that turns your business facts into a month of Instagram and Facebook posts, carousels, smart reels and WhatsApp share packs, in English, Hindi or Hinglish, with your approval before anything goes out. Free to explore; ₹149 for 30 days, no auto-renew.
+- Hour packs, paid once (India): 2 hours ₹399, 5 hours ₹899, 10 hours ₹1,599. Packs open soon.
+- The clock runs from the first question the app hears until you press Stop, counted to the second. Waiting for the interviewer is free for up to 10 minutes.
+- The key and its hours last 10 years from first use. Nothing auto-renews. One key works on up to 2 Windows PCs.
+- 2 free practice interviews on every PC before you buy.
+- Refunds for technical problems on our side: https://aisarthitech.com/refunds/
 
-## Company
+## Pages
 
-- [Products](https://aisarthitech.com/products/): all four apps on one page
-- [About](https://aisarthitech.com/about/): what AI Sarthi Tech does and why
-- [Contact](https://aisarthitech.com/contact/): business, partnership and press questions at contact@aisarthitech.com
-- Help with an app: support@interviewsarthi.com or https://interviewsarthi.com/help.html
-
-## Optional
-
+- [AI Sarthi Interview Assistant](https://aisarthitech.com/): features, prices and questions
+- [Help](https://aisarthitech.com/help/): quick answers about keys, hours and sound
+- [About](https://aisarthitech.com/about/): AI Sarthi Tech
+- [Contact](https://aisarthitech.com/contact/): contact@aisarthitech.com
 - [Privacy policy](https://aisarthitech.com/privacy/)
 - [Terms of use](https://aisarthitech.com/terms/)
-- [Interview Sarthi's own llms.txt](https://interviewsarthi.com/llms.txt): full details of every app, plans and prices
+- [Refund policy](https://aisarthitech.com/refunds/)
