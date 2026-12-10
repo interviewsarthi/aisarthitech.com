@@ -457,3 +457,5 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline-color:var(--a
 .site-footer{background:var(--surface);border-top-color:var(--line);color:var(--muted)}
 .site-footer h2{color:var(--text)}
 .site-footer a:hover{color:var(--accent)}
+/* Home hero shows the tall AI Sarthi Live panel: keep the Apply card off its transcript line. */
+@media (min-width:641px){.stage .float.f1{bottom:92px}}
