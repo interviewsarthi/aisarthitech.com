@@ -1,37 +1,42 @@
 # AI Sarthi Interview Assistant
 
-> AI Sarthi Interview Assistant is a Windows AI interview assistant from AI Sarthi Tech (Gurugram, India), with interview hours included. During a Teams, Zoom, Google Meet or other call it listens to the interviewer's question and shows a suggested answer from your own CV and the job description, in English, Hindi or Hinglish. No AI key or account is needed.
+> AI Sarthi Tech in Gurugram, Haryana, India makes a Windows app that hears the interviewer's question and shows a suggested answer from the candidate's CV, job description and work examples in seconds. AI is included. No AI key or app account is needed.
 
-## Prices
+## Product facts · 12 December 2026
 
-- Hour packs, paid once (India): 2 hours ₹399, 5 hours ₹899, 10 hours ₹1,599. On sale in India.
-- Download (free): https://apps.microsoft.com/detail/9PN0BDM93PRT
-- The clock runs from the first question the app hears until you press Stop, counted to the second. Waiting for the interviewer is free for up to 10 minutes.
-- The key and its hours last 10 years from first use. Nothing auto-renews. One key works on up to 2 Windows PCs.
-- Refunds for technical problems on our side: https://aisarthitech.com/refunds/
+- Requires Windows 10 version 2004 or later, or Windows 11, and internet. Works with calls playing through the PC, including Microsoft Teams, Zoom, Google Meet, Webex, Skype and WhatsApp.
+- The app writes a live transcript and suggests first-person answers in English, Hindi or Hinglish. Users can set length, tone and experience level, type a missed question, read coding questions or MCQs on screen, and review questions and feedback after pressing Stop.
+- No bot joins or speaks in the call. The panel is left out of supported full-screen and window shares on these Windows versions. Results depend on setup. Test first. Use only where allowed. Check AI suggestions before speaking.
+- [Free Microsoft Store download](https://apps.microsoft.com/detail/9PN0BDM93PRT). There is no free trial. Interviews, including live tests, use paid hours.
+
+## Interview hours in India
+
+- One-time payments by UPI, cards or netbanking. No renewal. 2 hours cost ₹399, 5 hours ₹899 and 10 hours ₹1,599.
+- A purchase key appears on screen and arrives by email. One person can use the same hours on up to 2 Windows PCs. Buy again with the same email to add hours. The key and hours last 10 years from first use.
+- The clock starts with the first question heard, including a test in your own voice, and runs to the second until Stop. Waiting is free for up to 10 minutes per interview and 30 minutes a day. Extra waiting counts.
+- A question at 10 am and Stop at 10:45 am use 45 minutes. For that length, 2 hours cover 2 interviews and 30 minutes left over, 5 hours cover 6 and 30 minutes left, and 10 hours cover 13 and 15 minutes left. The value used per interview is about ₹150, ₹135 and ₹120 respectively.
+- We refund an hour pack only when a technical problem on our side stops AI Sarthi Interview Assistant from working for you and we can't fix it. Write to contact@aisarthitech.com within 7 days of buying the pack, with your order number or key and what went wrong. See the [refund policy](https://aisarthitech.com/refunds/).
 
 ## Pages
 
-- [AI Sarthi Interview Assistant](https://aisarthitech.com/): features, prices and questions
-- [Help](https://aisarthitech.com/help/): quick answers about keys, hours and sound
-- [About](https://aisarthitech.com/about/): AI Sarthi Tech
-- [Contact](https://aisarthitech.com/contact/): contact@aisarthitech.com
-- [Privacy policy](https://aisarthitech.com/privacy/)
-- [Terms of use](https://aisarthitech.com/terms/)
-- [Refund policy](https://aisarthitech.com/refunds/)
-
-## Guides
-
-- [How an AI Interview Assistant Works, Step by Step Guide](https://aisarthitech.com/how-it-works/): How AI Sarthi Interview Assistant works: add your CV, start your call, and see a suggested answer from your own experience seconds after each question.
-- [AI Interview Assistant Price in India](https://aisarthitech.com/price/): AI Sarthi Interview Assistant costs ₹399 for 2 hours, ₹899 for 5 or ₹1,599 for 10, paid once. A 45-minute interview costs about ₹120 to ₹150.
-- [AI Assistant for Coding Interviews and Online Rounds](https://aisarthitech.com/coding-interview/): AI Sarthi Interview Assistant reads a coding question on the shared screen and gives code in your language plus a short explanation, in one click.
-- [Hindi and Hinglish Interview Answers, Live](https://aisarthitech.com/hinglish-interview-answers/): AI Sarthi Interview Assistant understands interviews in Hindi, English or Hinglish and suggests answers in the same mix, built from your own CV.
-- [AI Interview Assistant for Microsoft Teams](https://aisarthitech.com/teams/): Use AI Sarthi Interview Assistant in a Microsoft Teams interview: answers from your CV, desktop or browser Teams, sound setup and how to test it first.
-- [AI Interview Assistant for Zoom Interviews](https://aisarthitech.com/zoom/): AI Sarthi Interview Assistant in Zoom interviews: suggested answers from your CV, Zoom app or web client, screen vs window sharing, sound tips and testing.
-- [AI Interview Assistant for Google Meet](https://aisarthitech.com/google-meet/): AI Sarthi Interview Assistant in Google Meet interviews in Chrome or Edge: answers from your CV, what to present (window, not tab) and how to test.
-- [Can the Interviewer See the AI Assistant on Screen Share?](https://aisarthitech.com/invisible-in-screen-share/): Is AI Sarthi Interview Assistant invisible in screen share? The honest answer, what the interviewer can still notice, and how to test your setup first.
-- [Best AI Interview Assistant in India](https://aisarthitech.com/best-ai-interview-assistant-india/): How to pick the best AI interview assistant in India: Hindi and Hinglish, UPI in rupees, no subscription, answers from your CV, coding and refunds.
-- [AI interview assistant prices compared (December 2026)](https://aisarthitech.com/compare/): Pay-per-hour vs monthly AI interview assistants: what 1 hour and 5 hours of live help cost this month, checked on each pricing page on 10 December 2026.
-- [AI Sarthi Interview Assistant facts](https://aisarthitech.com/facts/): Checked facts about AI Sarthi Interview Assistant: what it does, Windows versions, languages, hour-pack prices, the clock, keys, refunds and contact.
-- [Who makes AI Sarthi Interview Assistant, and what we store](https://aisarthitech.com/trust/): Who is behind AI Sarthi Interview Assistant, how to reach a person, what stays on your PC, what leaves it, and what we never see.
-- [What's new in AI Sarthi Interview Assistant](https://aisarthitech.com/whats-new/): Dated changes to AI Sarthi Interview Assistant and its website: name, prices, hour packs and launch news.
+- [AI Sarthi Interview Assistant for Windows | AI included](https://aisarthitech.com/) — Get live interview answers from your CV in English, Hindi or Hinglish on Windows. Pay ₹399 for 2 hours with AI included. No account or AI key needed.
+- [AI Interview Assistant Guides for Windows | AI Sarthi](https://aisarthitech.com/guides/) — Explore clear guides for Teams, Zoom and Google Meet interviews, Hindi and Hinglish answers, coding questions, screen sharing and hour packs in India.
+- [How an AI Interview Assistant Works | AI Sarthi](https://aisarthitech.com/how-it-works/) — See a live interview example in Hindi, Hinglish or English. Add your CV on Windows, check your audio, read answers and review feedback after the call.
+- [AI Assistant for Coding Interviews and MCQs | AI Sarthi](https://aisarthitech.com/coding-interview/) — Learn how AI Sarthi reads a shared coding question on Windows. See code in Python, Java or C++, a short explanation and help with technical MCQs.
+- [Live Hindi and Hinglish Interview Answers | AI Sarthi](https://aisarthitech.com/hinglish-interview-answers/) — Read examples of Hindi and Hinglish interview answers from a CV. Learn how to follow language changes in HR and technical calls with AI Sarthi.
+- [AI Interview Assistant for Microsoft Teams | AI Sarthi](https://aisarthitech.com/teams/) — Use AI Sarthi in a Microsoft Teams interview on Windows. Get answers from your CV, check call audio and test sharing in Teams on desktop or the web.
+- [AI Interview Assistant for Zoom on Windows | AI Sarthi](https://aisarthitech.com/zoom/) — Set up AI Sarthi for Zoom interviews on Windows. Get answers from your CV, choose a speaker and test a window or full-screen share before the call.
+- [AI Interview Assistant for Google Meet | AI Sarthi](https://aisarthitech.com/google-meet/) — Set up AI Sarthi for a Google Meet interview in Chrome or Edge on Windows. Check audio and screen sharing and see live answers from your own CV.
+- [Can Interviewers See AI Sarthi During Screen Sharing?](https://aisarthitech.com/invisible-in-screen-share/) — Find out when AI Sarthi is left out of supported Windows screen sharing. Check the limits in Teams, Zoom and Google Meet and test your own setup.
+- [AI Interview Assistant Price in India | ₹399 for 2 Hours](https://aisarthitech.com/price/) — Compare ₹399, ₹899 and ₹1,599 packs. Calculate how many interviews fit, when the clock runs and what you pay with UPI. AI included, no renewal.
+- [Best AI Interview Assistant in India | Buyer’s Checklist](https://aisarthitech.com/best-ai-interview-assistant-india/) — Choose an AI interview assistant for India. Check CV-based answers, Hindi and Hinglish, coding, UPI prices, screen sharing and refund limits.
+- [AI Interview Assistant Prices Compared | December 2026](https://aisarthitech.com/compare/) — Compare what one or five hours of AI interview help cost in a month. See hour packs and subscriptions at prices checked on 10 December 2026.
+- [AI Sarthi Interview Assistant Facts | Prices and Limits](https://aisarthitech.com/facts/) — Check Windows versions, call apps, languages and hour packs for AI Sarthi Interview Assistant. See the clock rules, refund policy and official links.
+- [AI Sarthi Interview Assistant | Who We Are and Your Data](https://aisarthitech.com/trust/) — Find out who makes AI Sarthi Interview Assistant, what stays on your PC, how your interview information is used and how to contact the team.
+- [What’s New in AI Sarthi Interview Assistant](https://aisarthitech.com/whats-new/) — See dated updates to AI Sarthi Interview Assistant for Windows, including the Microsoft Store launch, prices in India, hour packs and new guides.
+- [AI Sarthi Interview Assistant Help | Sound, Keys and Hours](https://aisarthitech.com/help/) — Fix missing call sound, activate your purchase key, check your remaining interview hours or request a refund. Get help from the AI Sarthi Tech team.
+- [About AI Sarthi Tech | Windows Interview Assistant](https://aisarthitech.com/about/) — Meet AI Sarthi Tech in Gurugram, India. See why we built a Windows interview assistant with AI included and how to contact the people who support it.
+- [Contact AI Sarthi Tech | Support and Business Enquiries](https://aisarthitech.com/contact/) — Email AI Sarthi Tech in Gurugram for interview assistant help, orders, hour packs, partnerships or press. We usually reply within one working day.
+- [Privacy Policy | AI Sarthi Tech and Interview Assistant](https://aisarthitech.com/privacy/) — Read how AI Sarthi Tech handles your CV, interview sound, saved transcripts, purchase details and support messages. Learn how to manage your data.
+- [Terms of Use | AI Sarthi Interview Assistant](https://aisarthitech.com/terms/) — Read the terms for AI Sarthi Tech and its Windows interview app, including hour packs, time limits, key use, availability and how to contact us.
+- [Refund Policy for Hour Packs | AI Sarthi Tech](https://aisarthitech.com/refunds/) — Read the refund policy for AI Sarthi Interview Assistant. See which technical problems are covered and how to contact us within 7 days of buying a pack.
