@@ -8,7 +8,6 @@
 - Download (free): https://apps.microsoft.com/detail/9PN0BDM93PRT
 - The clock runs from the first question the app hears until you press Stop, counted to the second. Waiting for the interviewer is free for up to 10 minutes.
 - The key and its hours last 10 years from first use. Nothing auto-renews. One key works on up to 2 Windows PCs.
-- 2 free practice interviews on every PC before you buy.
 - Refunds for technical problems on our side: https://aisarthitech.com/refunds/
 
 ## Pages
@@ -25,7 +24,6 @@
 
 - [How an AI Interview Assistant Works, Step by Step Guide](https://aisarthitech.com/how-it-works/): How AI Sarthi Interview Assistant works: add your CV, start your call, and see a suggested answer from your own experience seconds after each question.
 - [AI Interview Assistant Price in India](https://aisarthitech.com/price/): AI Sarthi Interview Assistant costs ₹399 for 2 hours, ₹899 for 5 or ₹1,599 for 10, paid once. A 45-minute interview costs about ₹120 to ₹150.
-- [AI Interview Assistant Free Trial](https://aisarthitech.com/free-trial/): Try AI Sarthi Interview Assistant free: 2 practice interviews of about 3 minutes on every PC, with answers from your own CV. No card, no account.
 - [AI Assistant for Coding Interviews and Online Rounds](https://aisarthitech.com/coding-interview/): AI Sarthi Interview Assistant reads a coding question on the shared screen and gives code in your language plus a short explanation, in one click.
 - [Hindi and Hinglish Interview Answers, Live](https://aisarthitech.com/hinglish-interview-answers/): AI Sarthi Interview Assistant understands interviews in Hindi, English or Hinglish and suggests answers in the same mix, built from your own CV.
 - [AI Interview Assistant for Microsoft Teams](https://aisarthitech.com/teams/): Use AI Sarthi Interview Assistant in a Microsoft Teams interview: answers from your CV, desktop or browser Teams, sound setup and how to test it first.
