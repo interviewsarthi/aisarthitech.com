@@ -4,7 +4,8 @@
 
 ## Prices
 
-- Hour packs, paid once (India): 2 hours ₹399, 5 hours ₹899, 10 hours ₹1,599. Packs open soon.
+- Hour packs, paid once (India): 2 hours ₹399, 5 hours ₹899, 10 hours ₹1,599. On sale in India.
+- Download (free): https://apps.microsoft.com/detail/9PN0BDM93PRT
 - The clock runs from the first question the app hears until you press Stop, counted to the second. Waiting for the interviewer is free for up to 10 minutes.
 - The key and its hours last 10 years from first use. Nothing auto-renews. One key works on up to 2 Windows PCs.
 - 2 free practice interviews on every PC before you buy.
