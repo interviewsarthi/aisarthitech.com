@@ -1,25 +1,39 @@
 # AI Sarthi Interview Assistant
 
-> AI Sarthi Tech in Gurugram, Haryana, India makes a Windows app that hears the interviewer's question and shows a suggested answer from the candidate's CV, job description and work examples in seconds. AI is included. No AI key or app account is needed.
+> Shows answers from your CV during your interview, and the answer window stays hidden from the interviewer when you share your screen.
+> Hidden only from supported screen sharing on Windows 10 (version 2004 or later) and Windows 11. Test it first. Use it only where allowed.
 
 ## Product facts · 13 December 2026
 
-- Requires Windows 10 version 2004 or later, or Windows 11, and internet. Works with calls playing through the PC, including Microsoft Teams, Zoom, Google Meet, Webex, Skype and WhatsApp.
-- The app writes a live transcript and suggests first-person answers in English, Hindi or Hinglish. English is the default. Choose English for an English answer to a Hindi question, Hinglish for a mixed answer or the interviewer’s language to follow a switch. Hindi and Hinglish replies use English letters. Users can set length, tone and experience level, type a missed question, read coding questions or MCQs on screen, and review questions and feedback after pressing Stop.
-- No bot joins or speaks in the call. The panel is left out of supported full-screen and window shares on these Windows versions. Results depend on setup. Test first. Use only where allowed. Check AI suggestions before speaking.
-- [Free Microsoft Store download](https://apps.microsoft.com/detail/9PN0BDM93PRT). There is no free trial. Interviews, including live tests, use paid hours.
+- AI Sarthi Tech in Gurugram, Haryana, India makes this Windows interview app. A CV is a summary of your education, skills and work. Screen sharing means showing a window or your whole screen to others.
+- You need internet and Windows 10 (version 2004 or later) or Windows 11. A phone alone or a Mac won’t run it. A call that plays through the PC works in a browser or desktop app, including Microsoft Teams, Zoom, Google Meet, Webex, Skype and WhatsApp. No browser add-on needed.
+- [Free Microsoft Store download](https://apps.microsoft.com/detail/9PN0BDM93PRT). No free trial. Interviews and live tests use paid time. AI is included. No app account or separate AI key needed.
+- [Follow an example interview](https://aisarthitech.com/#example). Riya buys hours, pastes her key (the purchase code starting with AS-) and presses Activate. She adds a CV, the job description and a college project. She checks sound, joins the call and presses Start Live. Asked what she built, she sees a reply about her project. She checks the suggestion, speaks in her own words and presses Stop when done.
+
+## [Every feature, explained](https://aisarthitech.com/#features)
+
+- Add a PDF, Word (.docx) or text CV. Check your name and field. Without a CV, suggestions are general. In Your profile, paste the job description or add a file. Add work or college examples to draw on.
+- In Audio & devices, leave both devices on Automatic, play a video with speech, press Run sound check and speak during the six-second check. Try wired earphones or the laptop speaker if Bluetooth is unclear.
+- The live transcript shows who said what and keeps every part of long questions in view. Type a missed question. Follow-up suggestions use what was said earlier. Answers appear in seconds, written with “I” and bold points. Copy a suggestion for your notes. Check it even if marked “high confidence”.
+- English is the default. Keep English even for Hindi questions, choose Hinglish (Hindi mixed with English) or follow the interviewer’s language as it changes. Hindi and Hinglish replies use English letters.
+- In Answer style, choose Short (30–50 words), Normal (50–90), Detailed (150–250) or Automatic. Choose simple or polished English and your experience level. Changes save at once and apply to the next answer.
+- The app never joins as a guest or speaks. Move the answer window, resize the text, dim the window or choose light or dark. Only supported window and full-screen shares leave it out. Results depend on setup. Test with a phone or friend first. A browser tab or recording can differ. Use assistance only where allowed.
+- One click reads a problem on screen when requested. Check multiple-choice questions, review code or get a suggested solution in Auto, Python, Java, C++ or another available language. “Explain if asked” covers the approach, time and memory. Spoken technical questions work too.
+- Stop ends the clock and gives feedback on each question. Open Interviews for the saved summary. Transcripts and summaries are saved on the PC. Sharing for a longer report, if offered, and ratings are optional. Turn off Share usage numbers in Settings. See [your data](https://aisarthitech.com/trust/) for how sound and text are used.
+- [Help](https://aisarthitech.com/help/) in the app lets you report problems and read replies. If hours are missing, close and reopen the app. To move your key to another PC, release the old PC in Settings & key first.
 
 ## Interview hours in India
 
 - One-time payments by UPI, cards or netbanking. No renewal. 2 hours cost ₹399, 5 hours ₹899 and 10 hours ₹1,599.
-- A purchase key appears on screen and arrives by email. One person can use the same hours on up to 2 Windows PCs. Buy again with the same email to add hours. The key and hours last 10 years from first use.
+- Enter an email address and mobile number at checkout. A purchase key appears on screen and arrives by email. One person can use the same hours on up to 2 Windows PCs. Buy again with the same email to add hours. The key and hours last 10 years from first use.
 - [What uses my minutes?](https://aisarthitech.com/price/#hours) The clock starts with the first question heard, including a test in your own voice, and runs to the second until Stop. Waiting is free for up to 10 minutes per interview and 30 minutes a day. Extra waiting counts.
+- Home shows the time left. Warnings appear at 5 minutes and 1 minute. At zero, the current answer finishes and the interview stops. After 10 minutes of silence, speak or tap “I’m here” within 60 seconds or the interview ends.
 - A question at 10 am and Stop at 10:45 am use 45 minutes. For that length, 2 hours cover 2 interviews and 30 minutes left over, 5 hours cover 6 and 30 minutes left, and 10 hours cover 13 and 15 minutes left. The value used per interview is about ₹150, ₹135 and ₹120 respectively.
-- We refund an hour pack only when a technical problem on our side stops AI Sarthi Interview Assistant from working for you and we can't fix it. Write to contact@aisarthitech.com within 7 days of buying the pack, with your order number or key and what went wrong. See the [refund policy](https://aisarthitech.com/refunds/).
+- We refund an hour pack only when a technical problem on our side stops AI Sarthi Interview Assistant from working for you and we can't fix it. Write to contact@aisarthitech.com within 7 days of buying the pack, with your order number or key and what went wrong. If part of the pack was used, only unused hours are refundable. Refunds go back to the way you paid, usually within 7 working days. See the [refund policy](https://aisarthitech.com/refunds/).
 
 ## Pages
 
-- [AI Sarthi Interview Assistant for Windows | AI included](https://aisarthitech.com/) — Get live interview answers from your CV in English, Hindi or Hinglish on Windows. Pay ₹399 for 2 hours with AI included. No account or AI key needed.
+- [AI Sarthi Interview Assistant for Windows | AI included](https://aisarthitech.com/) — Get live interview answers from your CV on Windows in English, Hindi or Hinglish. Check screen sharing first. ₹399 for 2 hours with AI included. No free trial.
 - [AI Interview Assistant Guides for Windows | AI Sarthi](https://aisarthitech.com/guides/) — Explore clear guides for Teams, Zoom and Google Meet interviews, Hindi and Hinglish answers, coding questions, screen sharing and hour packs in India.
 - [How an AI Interview Assistant Works | AI Sarthi](https://aisarthitech.com/how-it-works/) — See a live interview example in Hindi, Hinglish or English. Add your CV on Windows, check your audio, read answers and review feedback after the call.
 - [AI Assistant for Coding Interviews and MCQs | AI Sarthi](https://aisarthitech.com/coding-interview/) — Learn how AI Sarthi reads a shared coding question on Windows. See code in Python, Java or C++, a short explanation and help with technical MCQs.

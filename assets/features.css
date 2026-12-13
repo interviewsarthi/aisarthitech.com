@@ -1,0 +1,43 @@
+/* Product introduction and the interview example */
+.hero h1 small { display: block; margin-top: 17px; color: var(--text); font-size: 16px; letter-spacing: 0; line-height: 1.4; font-weight: 500 }
+.hero .lead { margin-top: 14px; color: var(--ink); line-height: 1.42; max-width: 560px; font-weight: 550 }
+.hero .footnote { font-size: 16px; max-width: 555px; padding-left: 14px; border-left: 3px solid var(--gold); text-align: left; color: var(--text) }
+.intro-note { font-size: 16px; max-width: 560px; margin-inline: auto }
+.story-start { margin-top: 24px; max-width: 880px }
+.story-start strong:first-child,.after-story strong:first-child { color: var(--deep); margin-right: .3em }
+.conversation li:first-child p:first-of-type { font-weight: 400; font-size: 16px; line-height: 1.48; color: var(--text) }
+.conversation figure { margin-top: 14px }
+.after-story { font-size: 16px; text-align: left }
+.after-story a { margin-left: 0 }
+.example .conversation { margin-top: 20px }
+/* Topic lists stay in the page even without a script. */
+.features .showcase { gap: 6% }
+.features .showcase.reverse { align-items: start }
+.features .reverse h2,.features .split h2 { font-size: clamp(27px, 2.6vw, 36px) }
+.feature-list { margin-top: 20px; border-top: 1px solid var(--line) }
+.feature-list details { margin: 0 }
+.feature-list dl { padding: 0 0 22px; font-size: 16px; max-width: 65ch }
+.feature-list dt { font-weight: 700; color: var(--ink); margin-bottom: 4px }
+.feature-list dd + dt { margin-top: 18px }
+.feature-list dd span { display: block; margin-top: 6px; padding-left: 14px; border-left: 3px solid var(--gold) }
+.walkthrough { margin: 20px 0 36px 22px }
+.walkthrough li::marker { color: var(--violet); font-weight: bold }
+.walkthrough li { padding-left: 6px }
+.walkthrough li+li { margin-top: 12px }
+.pricing + .features { border-top: 1px solid var(--line) }
+.help .side a + h2 { margin-top: 24px; padding-top: 24px; border-top: 1px solid var(--line) }
+@media (min-width: 791px) and (max-width: 1110px) {
+  .features .showcase { gap: 4vw }
+}
+@media (max-width: 790px) {
+  .features .showcase { gap: 26px }
+  .hero .footnote { font-size: 15px }
+}
+@media (max-width: 540px) {
+  .hero { padding-top: 30px }
+  .hero .footnote { font-size: 14px; padding-left: 10px; line-height: 1.45; margin-top: 12px }
+  .intro-note { font-size: 15px; line-height: 1.45 }
+  .hero h1 small { font-size: 14px; margin-top: 12px }
+  .hero .lead { margin-top: 12px; font-size: 17px }
+  .conversation li>div { padding-right: 25px }
+}
