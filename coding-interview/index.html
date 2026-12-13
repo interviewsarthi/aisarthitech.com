@@ -13,7 +13,7 @@
     <link rel="icon" href="/favicon.ico" sizes="32x32 48x48">
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <link rel="preload" href="/assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="/assets/site.css?v=20261212c">
+    <link rel="stylesheet" href="/assets/site.css?v=20261213r">
     <script src="/assets/site.js?v=20261212c" defer></script>
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="AI Sarthi Tech">
@@ -204,7 +204,16 @@
             <article class="prose">
               <h2>How would you catch a duplicate order?</h2>
               <p>AI Sarthi Interview Assistant on Windows can suggest an approach to a spoken coding question. <a href="/price/">₹399 buys 2 hours</a> including AI. Live tests use paid time. There is no free trial.</p>
-              <p class="quote"><em>Example</em><em>Question</em> “How would you find the first repeated order ID in a Python list?”<em>What the CV says</em> Built a Python script to check a daily export of online orders.<em>Suggested answer</em> “I’d keep a set of IDs I’ve seen. For each order, I’d check the set before adding its ID. If it’s already there, I’d return that ID. If I finish the list, I’d return None.”</p>
+              <figure class="quote">
+                <p><em>Example</em><em>Question</em> “How would you find the first repeated order ID in a Python list?”<em>What the CV says</em> Built a Python script to check a daily export of online orders.</p>
+                <img src="/assets/screens/aisarthi-live-order-id.webp" srcset="/assets/screens/aisarthi-live-order-id@2x.webp 2x" width="494" height="204" loading="eager" alt="AI Sarthi suggests using a set to find a repeated order ID in Python">
+                <figcaption>
+                  <details>
+                    <summary>Suggested answer in text</summary>
+                    <p>“I’d keep a set of IDs I’ve seen. For each order, I’d check the set before adding its ID. If it’s already there, I’d return that ID. If I finish the list, I’d return None.”</p>
+                  </details>
+                </figcaption>
+              </figure>
               <p>Use AI help only where it is allowed. Check the details against your own experience. <a href="/price/#hours">What uses my minutes?</a></p>
               <h2 id="what-it-does-in-a-technical-round">What it does in a technical round</h2>
               <p>Technical interviews mix two kinds of questions. An interviewer might ask “How does a hash map handle collisions?” or “Tell me about a production incident.” You might also see a problem in a coding pad, a snippet to debug, or a multiple-choice question on screen. <strong>AI Sarthi Interview Assistant</strong> handles both.</p>
@@ -218,7 +227,7 @@
               <p>Multiple-choice questions on the screen get the same treatment, so you can check your choice quickly.</p>
               <figure class="shot">
                 <a href="/assets/screens/aisarthi-live-panel-light.webp">
-                  <img src="/assets/screens/aisarthi-live-panel-light.webp" alt="Light answer panel with a Python solution and highlighted points in an answer about a work incident" width="900" height="998" loading="lazy">
+                  <img src="/assets/screens/aisarthi-live-panel-light.webp" srcset="/assets/screens/aisarthi-live-panel-light-450.webp 450w, /assets/screens/aisarthi-live-panel-light.webp 900w" sizes="(max-width: 540px) calc(100vw - 68px), 507px" alt="Light answer panel with a Python solution and highlighted points in an answer about a work incident" width="900" height="998" loading="lazy">
                   <span>Live answer panel <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span>
                 </a>
               </figure>

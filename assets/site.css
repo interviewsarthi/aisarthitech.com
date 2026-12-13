@@ -88,18 +88,9 @@ summary::-webkit-details-marker { display: none }
 .terms a { white-space: nowrap }
 .terms { font-weight: 550; margin-top: 17px; font-size: 14px }
 .footnote { font-size: 13px; line-height: 1.5; max-width: 510px; color: #635f71; margin-top: 12px }
-.scene { position: relative; container-type: inline-size }
-.scene>img { width: 100% }
-.bubble { position: absolute; background: white; border: 1px solid #ded8ef; color: var(--ink); border-radius: 3.2cqw; box-shadow: 0 3px 2px #271f5010,0 16px 30px -13px #271f502c; letter-spacing: -.018em }
-.bubble div { display: flex; align-items: center; font-weight: 700; margin-bottom: 1.3cqw; gap: 1cqw; line-height: 1.3; font-size: max(12px,2.65cqw) }
-.ask { top: 11%; left: -1%; width: 41%; padding: 3.1cqw 3.3cqw; font-size: 3.43cqw; line-height: 1.34; font-weight: 600; border-bottom-right-radius: .6cqw }
-.ask div { color: var(--green); justify-content: space-between }
-.wave { width: 11cqw; color: #259a77 }
-.reply { bottom: 0; left: 13%; width: 81%; padding: 3cqw 4cqw; font-size: 3.38cqw; font-weight: 500; line-height: 1.38; border-left: max(4px,.9cqw) solid #7355e8; border-top-left-radius: .6cqw }
-.reply div { color: var(--violet); font-size: max(12px,2.8cqw) }
-.reply img { width: 4.6cqw; margin-right: .5cqw }
-.reply span { color: var(--text); font-weight: 550 }
-mark { background: var(--cream); color: var(--ink); font-weight: 700; border-radius: 4px; padding-inline: .1em; box-decoration-break: clone; -webkit-box-decoration-break: clone }
+.scene { min-width: 0 }
+.scene img:first-child { width: 90%; margin: auto }
+.scene img:last-child { position: relative; margin: -9% auto 0; width: 100%; max-width: 494px; box-shadow: 0 12px 28px -12px #271f5050; border-radius: 1.5% / 6% }
 .calls { border-block: 1px solid var(--line); background: white }
 .calls .wrap,.calls a,.calls span { display: flex; gap: 9px; align-items: center }
 .calls .wrap { padding-block: 30px; justify-content: space-between }
@@ -115,20 +106,21 @@ fieldset { border: 1px solid #d8d3ee; display: flex; background: #fff; padding: 
 fieldset span { display: flex; align-items: center; justify-content: center; padding: 8px 17px; font-size: 16px; font-weight: 650; border-radius: 11px; min-height: 44px; cursor: pointer }
 fieldset span:hover { color: var(--violet) }
 fieldset input:checked+span { color: white; background: var(--violet) }
-.conversation { display: none; list-style: none; counter-reset: steps; grid-template-columns: repeat(4,1fr); gap: 16px; margin-top: 32px }
+.conversation { display: none; list-style: none; counter-reset: steps; grid-template-columns: 1fr 1.1fr 1.45fr 1.15fr; gap: 16px; margin-top: 32px }
 .s0 { display: grid }
 .example:has([value="1"]:checked) .s0,.example:has([value="2"]:checked) .s0 { display: none }
 .example:has([value="1"]:checked) .s1,.example:has([value="2"]:checked) .s2 { display: grid }
-.conversation li { padding: 22px; background: white; border-radius: 20px; border: 1px solid #ded9f2; position: relative; counter-increment: steps }
+.conversation li { min-width: 0; padding: 22px; background: white; border-radius: 20px; border: 1px solid #ded9f2; position: relative; counter-increment: steps }
 .conversation li:before { content: counter(steps,decimal-leading-zero); color: #675f86; font-size: 15px; position: absolute; right: 20px; top: 23px; font-weight: 600 }
-.conversation li:nth-child(3) { border-color: #9384ea; box-shadow: 0 4px 0 #ddd6ff }
+.conversation figure img { width: 100%; max-width: 494px }
+.conversation figcaption>p { margin-top: 12px }
 .conversation li:first-child .icon,.conversation li:last-child .icon { color: var(--green) }
 .conversation li:nth-child(2) .icon { color: var(--violet) }
 .conversation li>div>.icon { height: 26px; width: 26px; display: block }
 .conversation h3 { font-size: 19px; margin: 16px 0 10px }
 .conversation p { font-size: 16px; line-height: 1.48 }
 .conversation li:first-child p { font-size: 21px; color: var(--ink); font-weight: 550 }
-.conversation .snippet { font-size: 14px; display: flex; gap: 9px; background: var(--cream); color: var(--ink); font-weight: 600; border-radius: 10px; padding: 10px }
+.conversation .snippet { font-size: 14px; display: flex; gap: 9px; color: var(--ink); font-weight: 600 }
 :lang(hi) { font-family: system-ui,sans-serif; line-height: 1.7 }
 .after-story a { display: inline-block; margin-left: 8px }
 /* Product details */
@@ -258,7 +250,11 @@ time { color: var(--violet); font-weight: 700; font-size: 19px }
 .prose .fine { text-align: left }
 .prose .shot { max-width: 555px; margin-inline: auto; padding: 24px 24px 16px }
 .prose code { font-size: .89em; overflow-wrap: anywhere }
-.prose .quote { font-size: 17px; background: #f6f4ff; border-left: 4px solid #927ef1; border-radius: 0 12px 12px 0; padding: 18px 22px }
+.prose .quote { font-size: 17px; margin-block: 20px; background: #f6f4ff; border-radius: 14px; padding: 18px clamp(12px, 3vw, 24px) 4px }
+.quote img { margin: 14px auto 0; width: 100%; max-width: 494px }
+figcaption details:not(.mobile) { border: 0 }
+figure figcaption details:not(.mobile) summary { font-size: 15px; padding-block: 12px; color: var(--violet) }
+.quote details p { padding-bottom: 14px }
 .quote em { font-weight: 700; color: var(--violet); font-style: normal; display: block }
 .quote em:not(:first-child) { margin-top: 8px }
 .short-index { display: none }
@@ -342,8 +338,6 @@ footer h2 { font-size: 17px; letter-spacing: -.02em; margin-bottom: 12px }
   .hero .icon { width: 17px }
   .platform,.terms { font-size: 13px }
   .included { font-size: 15px }
-  .bubble div { font-size: 12px }
-  .reply { font-size: 3.6cqw }
   .calls .wrap { flex-wrap: wrap; gap: 12px; padding: 22px 0 }
   .calls svg { width: 23px; height: 23px }
   .calls a,.calls span { gap: 5px; font-size: 14px }
@@ -396,9 +390,6 @@ footer h2 { font-size: 17px; letter-spacing: -.02em; margin-bottom: 12px }
   .hero .lead { margin-top: 22px }
   .hero { padding-block: 34px }
   .scene { width: min(100%,460px); margin: auto }
-  .ask { left: 0; font-size: 3.7cqw }
-  .reply { left: 7%; width: 87%; font-size: 3.9cqw }
-  .bubble div { font-size: max(12px,2.8cqw) }
   .packs p { line-height: 1.35 }
   .pack-top h3 { font-size: 22px }
   .amount { font-size: 32px }
@@ -484,13 +475,7 @@ footer h2 { font-size: 17px; letter-spacing: -.02em; margin-bottom: 12px }
   .terms { font-size: 13px; margin-top: 13px; text-wrap: initial }
   .footnote { line-height: 1.35; margin-top: 9px }
   .duo { gap: 10px }
-  .ask { font-size: max(13px,3.95cqw); top: 6%; padding: 3.3cqw; line-height: 1.32; width: 42% }
-  .ask div { flex-wrap: wrap; margin-bottom: 6px }
-  .ask .wave { width: 9cqw }
-  .reply { font-size: max(14px,4cqw); left: 4%; width: 93% }
-  .reply img { width: 19px }
-  .bubble { border-radius: 13px }
-  .scene { max-width: 330px; padding-bottom: 6px }
+  .scene img:first-child { width: min(72%, 270px) }
   .calls a,.calls span { flex-direction: column; font-size: 13px; text-align: center }
   .calls svg { width: 26px; height: 26px }
   h2 { font-size: 30px }
