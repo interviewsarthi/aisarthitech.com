@@ -45,3 +45,14 @@ if (slider) {
   calculate();
   slider.closest('.slider').hidden = false;
 }
+
+// Only the public pages marked for decoration load the extra artwork.
+if (document.currentScript.hasAttribute('data-festive') && !/^\/(live|prep)\/app(\/|$)/.test(location.pathname)) {
+  window.addEventListener('load', () => {
+    const script = document.createElement('script');
+    script.async = true;
+    script.fetchPriority = 'low';
+    script.src = '/assets/festive.js?v=20261213';
+    document.head.append(script);
+  }, { once: true });
+}
