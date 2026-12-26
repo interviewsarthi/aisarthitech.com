@@ -1,0 +1,33 @@
+/* Only for the Hindi pages: room for the letters above and below the line, and simple two-column lists. */
+/* The site's own letters first; Hindi letters come from the computer or phone. Without this the English menu would lose its font too. */
+.hindi:lang(hi),.hindi :lang(hi) { font-family: "DM Sans","Noto Sans Devanagari","Nirmala UI",system-ui,sans-serif }
+.hindi main h1,.hindi main h2,.hindi main h3 { letter-spacing: 0 }
+.hindi main h1 { font-size: clamp(32px,3.5vw,48px); line-height: 1.35 }
+.hindi main h2 { font-size: clamp(25px,2.6vw,34px); line-height: 1.4 }
+.hindi main h3 { font-size: 19px; line-height: 1.5 }
+.hindi main .lead { line-height: 1.7 }
+.hindi .prose h2 { font-size: clamp(24px,2.1vw,29px); line-height: 1.4 }
+.hindi .prose h3 { margin-top: 26px }
+.hindi .prose h2+h3 { margin-top: 0 }
+.hindi .prose h3+p { margin-top: 6px }
+.hindi .prose .say+.say { margin-top: 24px }
+.hindi .prose .quote { padding-bottom: 18px }
+.hindi .prose .fine { font-size: 15px; color: var(--text) }
+.hindi .toc a { line-height: 1.6 }
+.grid-wrap { margin-block: 16px; overflow-x: auto; border: 1px solid var(--line); border-radius: 14px }
+.grid { width: 100%; border-collapse: collapse; font-size: 16px; line-height: 1.6 }
+.grid th,.grid td { padding: 11px 16px; text-align: left; vertical-align: top }
+.grid tbody tr+tr>*,.grid thead+tbody tr:first-child>* { border-top: 1px solid var(--line) }
+.grid thead th { background: var(--lilac); color: var(--deep); font-weight: 700 }
+.grid tbody th { color: var(--ink); font-weight: 650; width: 38% }
+.prose .pick { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px }
+.prose .pick li+li { margin-top: 0 }
+.prose .pick a { display: block; height: 100%; padding: 12px 16px; border: 1px solid var(--line); border-radius: 12px; text-decoration: none }
+.prose .pick a:hover { border-color: var(--violet) }
+.prose .pick span { display: block; color: var(--text); font-weight: 400; font-size: 15px }
+@media (max-width: 560px) {
+  .hindi main h1 { font-size: 29px }
+  .hindi .banner h1 { padding-right: 64px }
+  .grid th,.grid td { padding: 10px 12px }
+  .prose .pick { grid-template-columns: minmax(0,1fr) }
+}

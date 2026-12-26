@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="hi-IN" class="no-js">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CNC Operator Interview Questions in Hindi, Answers</title>
+    <meta name="description" content="CNC and VMC operator interview questions in Hindi with answers: G and M codes, offsets, zero return, tool wear, alarm, collision and first piece setting.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://aisarthitech.com/interview-questions-in-hindi/cnc-operator/">
+    <meta name="theme-color" content="#fffcf6">
+    <meta name="color-scheme" content="light">
+    <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="32x32 48x48">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="preload" href="/assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/site.css?v=20261213r">
+    <link rel="stylesheet" href="/assets/hindi.css?v=20261227">
+    <script src="/assets/site.js?v=20261213" defer data-festive></script>
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="AI Sarthi Tech">
+    <meta property="og:locale" content="hi_IN">
+    <meta property="og:title" content="CNC Operator Interview Questions in Hindi, Answers">
+    <meta property="og:description" content="CNC and VMC operator interview questions in Hindi with answers: G and M codes, offsets, zero return, tool wear, alarm, collision and first piece setting.">
+    <meta property="og:url" content="https://aisarthitech.com/interview-questions-in-hindi/cnc-operator/">
+    <meta property="og:image" content="https://aisarthitech.com/assets/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://aisarthitech.com/#org",
+            "name": "AI Sarthi Tech",
+            "url": "https://aisarthitech.com/",
+            "logo": "https://aisarthitech.com/assets/icon-512.png",
+            "email": "contact@aisarthitech.com",
+            "foundingDate": "2026",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Gurugram",
+              "addressRegion": "Haryana",
+              "addressCountry": "IN"
+            }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://aisarthitech.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Guides",
+                "item": "https://aisarthitech.com/guides/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "हिंदी में इंटरव्यू",
+                "item": "https://aisarthitech.com/interview-questions-in-hindi/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "CNC ऑपरेटर",
+                "item": "https://aisarthitech.com/interview-questions-in-hindi/cnc-operator/"
+              }
+            ]
+          },
+          {
+            "@type": "Article",
+            "headline": "CNC ऑपरेटर इंटरव्यू के सवाल और जवाब",
+            "description": "CNC and VMC operator interview questions in Hindi with answers: G and M codes, offsets, zero return, tool wear, alarm, collision and first piece setting.",
+            "datePublished": "2026-12-27",
+            "dateModified": "2026-12-27",
+            "author": {
+              "@id": "https://aisarthitech.com/#org"
+            },
+            "publisher": {
+              "@id": "https://aisarthitech.com/#org"
+            },
+            "mainEntityOfPage": "https://aisarthitech.com/interview-questions-in-hindi/cnc-operator/",
+            "image": "https://aisarthitech.com/assets/og-image.png",
+            "inLanguage": "hi-IN"
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "VMC और टर्निंग के सवाल अलग हैं?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "VMC में टूल की लंबाई का ऑफ़सेट (G43), वाइस का ज़ीरो और फ़ेस मिलिंग। टर्निंग में X व्यास, नोज़ रेडियस और थ्रेडिंग।"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "प्रोग्रामिंग न आए तो?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "ऑपरेटर के लिए कोड पढ़ना और नंबर बदलना काफ़ी है। एक आसान स्टेप वाला शाफ्ट काग़ज़ पर लिखने का अभ्यास करें।"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="hindi">
+    <a class="skip" href="#main">Skip to content</a>
+    <header id="top" lang="en-IN">
+      <div class="wrap bar">
+        <a class="logo" href="/"><img alt="" src="/assets/mark.svg" width="38" height="38"><span>AI Sarthi <b>Tech</b></span></a>
+        <nav aria-label="Main" class="desktop">
+          <a href="/how-it-works/">How it works</a>
+          <a href="/#features">Features</a>
+          <a href="/price/">Prices</a>
+          <a href="/guides/">Guides</a>
+          <a href="/help/">Help</a>
+        </nav>
+        <a class="btn install" href="/#download"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M2 2h9v9H2zM13 2h9v9h-9zM2 13h9v9H2zM13 13h9v9h-9z"/></svg>Download<span> for Windows</span></a>
+        <details class="mobile">
+          <summary aria-label="Menu"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18M3 12h18M3 19h18"/></svg></summary>
+          <nav aria-label="Main">
+            <a href="/how-it-works/">How it works</a>
+            <a href="/#features">Features</a>
+            <a href="/price/">Prices</a>
+            <a href="/guides/">Guides</a>
+            <a href="/help/">Help</a>
+            <a href="/about/">About</a>
+            <a href="/contact/">Contact</a>
+          </nav>
+        </details>
+      </div>
+    </header>
+    <main id="main">
+      <section class="banner">
+        <div class="wrap">
+          <div>
+            <nav class="crumbs" aria-label="Breadcrumb">
+              <a href="/">Home</a>
+              <a href="/guides/">Guides</a>
+              <a href="/interview-questions-in-hindi/">हिंदी में इंटरव्यू</a>
+              <span aria-current="page">CNC ऑपरेटर</span>
+            </nav>
+            <h1>CNC ऑपरेटर इंटरव्यू के सवाल और जवाब</h1>
+            <p class="lead">CNC वाले से मालिक का सबसे बड़ा डर एक ही है: टूल का जॉब में घुस जाना। इसलिए हर जवाब में दिखाइए कि आप चलाने से पहले जाँचते हैं।</p>
+            <p class="byline">AI Sarthi Tech &nbsp;·&nbsp; 27 दिसंबर 2026</p>
+          </div>
+          <img class="spot" src="/assets/paper.svg" width="240" height="180" alt="">
+        </div>
+      </section>
+      <section class="block article">
+        <div class="wrap">
+          <div class="reading">
+            <aside class="index-nav">
+              <nav aria-label="इस पेज पर" class="toc">
+                <b>इस पेज पर</b>
+                <a href="#part-1">इंटरव्यू में क्या होता है</a>
+                <a href="#part-2">अपना परिचय कैसे दें</a>
+                <a href="#part-3">रोज़ के कोड</a>
+                <a href="#part-4">CNC ऑपरेटर: सवाल और जवाब</a>
+                <a href="#part-5">अंग्रेज़ी में पूछ लें तो</a>
+                <a href="#part-6">इनसे बचें</a>
+                <a href="#part-7">आप भी यह पूछिए</a>
+                <a href="#part-8">साथ क्या ले जाएँ</a>
+              </nav>
+              <details class="short-index">
+                <summary>इस पेज पर</summary>
+                <nav aria-label="इस पेज पर, छोटी सूची" class="toc">
+                <a href="#part-1">इंटरव्यू में क्या होता है</a>
+                <a href="#part-2">अपना परिचय कैसे दें</a>
+                <a href="#part-3">रोज़ के कोड</a>
+                <a href="#part-4">CNC ऑपरेटर: सवाल और जवाब</a>
+                <a href="#part-5">अंग्रेज़ी में पूछ लें तो</a>
+                <a href="#part-6">इनसे बचें</a>
+                <a href="#part-7">आप भी यह पूछिए</a>
+                <a href="#part-8">साथ क्या ले जाएँ</a>
+                </nav>
+              </details>
+            </aside>
+            <article class="prose">
+              <h2 id="part-1">इंटरव्यू में क्या होता है</h2>
+              <p>सेटर या प्रोग्रामर सवाल पूछता है, फिर मशीन पर: ऑफ़सेट डालना, सिंगल ब्लॉक में चलाना, एक पीस नापना। कंट्रोलर (Fanuc, Siemens, Mitsubishi) का नाम पहले पूछ लें।</p>
+              <h2 id="part-2">अपना परिचय कैसे दें</h2>
+              <figure class="quote"><p><em>नमूना</em>मैं अर्जुन, ITI टर्नर। दो साल CNC टर्निंग सेंटर पर, Fanuc कंट्रोल। पंप के शाफ्ट बनाता था, टॉलरेंस 20 माइक्रोन। एक शिफ़्ट में 110 पीस और सेटिंग खुद करता हूँ। छोटे बदलाव प्रोग्राम में कर लेता हूँ।</p></figure>
+              <p class="fine">यह सिर्फ़ ढाँचा है। नाम, शहर, साल और नंबर अपने सच्चे रखिए।</p>
+              <h2 id="part-3">रोज़ के कोड</h2>
+              <div class="grid-wrap"><table class="grid"><tbody><tr><th scope="row">G00</th><td>तेज़ी से जाना, काटना नहीं</td></tr><tr><th scope="row">G01</th><td>सीधी लाइन में काटना</td></tr><tr><th scope="row">G02, G03</th><td>घड़ी की दिशा, उल्टी दिशा</td></tr><tr><th scope="row">G54</th><td>वर्क ऑफ़सेट</td></tr><tr><th scope="row">M03, M05</th><td>स्पिंडल चालू, बंद</td></tr><tr><th scope="row">M08, M09</th><td>कूलेंट चालू, बंद</td></tr><tr><th scope="row">M30</th><td>प्रोग्राम ख़त्म</td></tr></tbody></table></div>
+              <h2 id="part-4">CNC ऑपरेटर: सवाल और जवाब</h2>
+              <h3>वर्क ऑफ़सेट और टूल ऑफ़सेट में क्या फ़र्क़ है?</h3>
+              <p>वर्क ऑफ़सेट मशीन को बताता है कि जॉब का ज़ीरो कहाँ है। टूल ऑफ़सेट बताता है कि हर टूल कितना लंबा या कहाँ है। एक जगह की गलती दोनों में से किसमें है, यह पहले समझता हूँ।</p>
+              <h3>व्यास 25.00 चाहिए, 25.04 आ रहा है?</h3>
+              <p>टर्निंग में X के वियर ऑफ़सेट में माइनस 0.04, क्योंकि ज़्यादातर मशीनों में X व्यास में होता है। फिर एक पीस काटकर नापता हूँ। ज्योमेट्री ऑफ़सेट को नहीं छेड़ता।</p>
+              <h3>नया प्रोग्राम पहली बार कैसे चलाते हैं?</h3>
+              <p>पहले ग्राफ़िक या ड्राई रन, फिर Z ऊपर रखकर, सिंगल ब्लॉक, रैपिड 25 प्रतिशत, हाथ फ़ीड होल्ड पर। "Distance to go" पढ़ता हूँ: टूल पास है और दूरी ज़्यादा दिखाए तो रोक।</p>
+              <h3>टूल घिस गया है, यह कैसे पता चलता है?</h3>
+              <p>सतह खुरदरी, आवाज़ बदलना, नाप का धीरे-धीरे खिसकना, स्पिंडल लोड बढ़ना। मैं पीस की गिनती पर इन्सर्ट बदलता हूँ, टूटने तक नहीं चलाता।</p>
+              <h3>बिजली गई और मशीन बीच में रुक गई?</h3>
+              <p>आने पर पहले टूल को जॉब से सुरक्षित निकालता हूँ, ज़ीरो रिटर्न जहाँ ज़रूरी हो, टूल की नोक देखता हूँ। प्रोग्राम वहीं से नहीं, टूल की शुरुआत से।</p>
+              <h3>G02 और G03 याद कैसे रखते हैं?</h3>
+              <p>G02 घड़ी की तरह। ड्रॉइंग पर उंगली घुमाकर देखता हूँ। टर्निंग में टूल पोस्ट आगे है या पीछे, इससे दिशा समझने में गलती होती है, इसलिए ग्राफ़िक ज़रूर देखता हूँ।</p>
+              <h3>चैटर, यानी कंपन के निशान आ रहे हैं?</h3>
+              <p>ओवरहैंग कम करना, जॉब की पकड़ और टेलस्टॉक, फिर RPM थोड़ा बदलना, और फ़ीड बढ़ाकर देखना। एक समय में एक ही चीज़ बदलता हूँ।</p>
+              <h3>आपसे कभी टक्कर हुई?</h3>
+              <p>एक बार, G54 की जगह G55 रह गया था। इन्सर्ट और होल्डर गया, 1,800 का नुक़सान। तुरंत बताया। तब से मेरी पर्ची में पहली लाइन है: ऑफ़सेट नंबर।</p>
+              <h2 id="part-5">अंग्रेज़ी में पूछ लें तो</h2>
+              <div class="say" lang="en"><h3>What is a canned cycle?</h3>
+              <p>One line of code that does a full repeated job, like G81 for drilling. It saves many lines in the program.</p></div>
+              <div class="say" lang="en"><h3>How do you calculate RPM?</h3>
+              <p>Cutting speed times 1000, divided by pi times diameter. For 150 m per minute and 50 mm, it is about 955 RPM.</p></div>
+              <h2 id="part-6">इनसे बचें</h2>
+              <ul><li>"अलार्म आए तो रीसेट दबा देता हूँ।"</li><li>कंट्रोलर का नाम भूलना।</li><li>दरवाज़े का इंटरलॉक बंद करके चलाने की बात।</li></ul>
+              <h2 id="part-7">आप भी यह पूछिए</h2>
+              <ul><li>कौन सा कंट्रोलर है और सेटिंग कौन करता है?</li><li>एक ऑपरेटर कितनी मशीन देखता है?</li></ul>
+              <h2 id="part-8">साथ क्या ले जाएँ</h2>
+              <p>ITI और NAC, अनुभव पत्र, नापने के अपने औज़ार की सूची, किसी पार्ट की फ़ोटो अगर कंपनी ने इजाज़त दी हो।</p>
+            </article>
+          </div>
+          <aside class="cta">
+            <div>
+              <div class="label">AI शामिल है</div>
+              <h2>इंटरव्यू Zoom, Teams या Google Meet पर है?</h2>
+              <p>कुछ कंपनियाँ पहला दौर वीडियो कॉल पर लेती हैं। AI Sarthi Interview Assistant आपके Windows कंप्यूटर पर चलता है, सवाल सुनता है और आपके CV से जवाब सुझाता है। सवाल हिंदी में हो तो जवाब Hinglish (अंग्रेज़ी अक्षरों में हिंदी) या अंग्रेज़ी में दिखता है।</p>
+              <p>2 घंटे ₹399, 5 घंटे ₹899, 10 घंटे ₹1,599। एक बार का भुगतान, UPI से भी। मुफ़्त ट्रायल नहीं है। सिर्फ़ वहीं इस्तेमाल करें जहाँ इसकी इजाज़त हो, और हर सुझाव को अपने अनुभव से मिलाकर बोलें।</p>
+            </div>
+            <div>
+              <a class="btn primary" href="/price/">दाम देखें<svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+              <a href="/how-it-works/">यह कैसे काम करता है</a>
+            </div>
+          </aside>
+        </div>
+      </section>
+      <section class="block questions" id="questions">
+        <div class="wrap">
+          <div class="split">
+            <div>
+              <div class="label">आम सवाल</div>
+              <h2>लोग यह भी पूछते हैं</h2>
+              <p>पेज में कोई गलती दिखे तो <a href="mailto:contact@aisarthitech.com">contact@aisarthitech.com</a> पर बताइए।</p>
+            </div>
+            <div class="faq">
+              <details open><summary>VMC और टर्निंग के सवाल अलग हैं?</summary><div class="answer">VMC में टूल की लंबाई का ऑफ़सेट (G43), वाइस का ज़ीरो और फ़ेस मिलिंग। टर्निंग में X व्यास, नोज़ रेडियस और थ्रेडिंग।</div></details>
+              <details><summary>प्रोग्रामिंग न आए तो?</summary><div class="answer">ऑपरेटर के लिए कोड पढ़ना और नंबर बदलना काफ़ी है। एक आसान स्टेप वाला शाफ्ट काग़ज़ पर लिखने का अभ्यास करें।</div></details>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="block more">
+        <div class="wrap">
+          <h2>आगे पढ़ें</h2>
+          <div class="related n3">
+            <a class="rel" href="/interview-questions-in-hindi/diesel-mechanic/"><span><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></span><h3>डीज़ल मैकेनिक</h3><p>गाड़ी का धुआँ मैकेनिक की पहली किताब है।</p></a>
+            <a class="rel" href="/interview-questions-in-hindi/electrician/"><span><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></span><h3>इलेक्ट्रीशियन</h3><p>इलेक्ट्रीशियन के इंटरव्यू में तीन चीज़ें परखी जाती हैं: बेसिक साफ़ हैं या नहीं, हाथ का काम आता है या नहीं, और आप सप्लाई बंद किए बिना काम तो नहीं करते।</p></a>
+            <a class="rel" href="/interview-questions-in-hindi/salary-ki-baat/"><span><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></span><h3>सैलरी की बात</h3><p>जो पहले से बाज़ार का दाम पता करके आता है, उसे माँगते हुए शर्म नहीं आती।</p></a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer lang="en-IN">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <a class="logo" href="/"><img alt="" src="/assets/mark.svg" width="38" height="38"><span>AI Sarthi <b>Tech</b></span></a>
+            <p>AI Sarthi Interview Assistant for Windows suggests answers from your CV. Its window stays hidden only from supported screen sharing. Test it first. Use it only where allowed. AI included.</p>
+            <a href="mailto:contact@aisarthitech.com">contact@aisarthitech.com</a>
+          </div>
+          <nav aria-label="Product">
+            <h2>Interview Assistant</h2>
+            <a href="/how-it-works/">How it works</a>
+            <a href="/#features">Features</a>
+            <a href="/price/">Prices</a>
+            <a href="/compare/">Compare prices</a>
+            <a href="/#download">Download for Windows</a>
+          </nav>
+          <nav aria-label="Resources">
+            <h2>Resources</h2>
+            <a href="/guides/">All guides</a>
+            <a href="/help/">Help</a>
+            <a href="/facts/">Product facts</a>
+            <a href="/whats-new/">What’s new</a>
+            <a href="/trust/">Your data</a>
+          </nav>
+          <nav aria-label="Company">
+            <h2>AI Sarthi Tech</h2>
+            <a href="/about/">About us</a>
+            <a href="/contact/">Contact</a>
+            <a href="/privacy/">Privacy policy</a>
+            <a href="/terms/">Terms of use</a>
+            <a href="/refunds/">Refund policy</a>
+          </nav>
+        </div>
+        <div class="foot">
+          <span>© 2026 AI Sarthi Tech · Made in Gurugram, India</span>
+          <a href="#top">Back to top <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
